@@ -12,3 +12,9 @@
 /dependencies
 /mgmt_core_wrapper
 /logs
+# Cocotb virtual environment and simulation results
+/venv-cocotb/
+/verilog/dv/cocotb/sim/
+*.vcd
+*.vvp
+__pycache__/

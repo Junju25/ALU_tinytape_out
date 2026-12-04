@@ -197,11 +197,18 @@ endmodule
 // ============================================================================
 // 8. MÓDULO PRINCIPAL (TOP-LEVEL): ALU UNIFICADA
 // ============================================================================
+
 module alu (
-    input  wire [3:0] A,
-    input  wire [3:0] B,
-    input  wire       M,
-    input  wire [1:0] S,
+    `ifdef USE_POWER_PINS
+        inout wire vccd1,
+        inout wire vssd1,
+    `endif
+
+    input wire [3:0] A,
+    input wire [3:0] B,
+    input wire M,
+    input wire [1:0] S,
+
     output wire [7:0] Y,
     output wire [4:0] IO_BUS
 );

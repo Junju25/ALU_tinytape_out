@@ -1,0 +1,3 @@
+Tests:
+    - {name: alu_test, sim: RTL}
+    - {name: alu_test, sim: GL}
