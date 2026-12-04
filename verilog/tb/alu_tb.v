@@ -8,7 +8,7 @@ module alu_tb;
     reg [1:0] S;
 
     wire [7:0] Y;
-    wire [7:0] IO_BUS;
+    wire [4:0] IO_BUS;
 
     alu DUT (
         .A(A),

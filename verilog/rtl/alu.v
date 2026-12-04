@@ -198,12 +198,12 @@ endmodule
 // 8. MÓDULO PRINCIPAL (TOP-LEVEL): ALU UNIFICADA
 // ============================================================================
 module alu (
-    input  wire [3:0] A,        // 4 terminales de entrada (Operando A)
-    input  wire [3:0] B,        // 4 terminales de entrada (Operando B) -> Total: 8 entradas
-    input  wire       M,        // Selector de Modo: 0 = Aritmético, 1 = Lógico
-    input  wire [1:0] S,        // Selectores de Operación (S[1]=S1, S[0]=S0)
-    output wire [7:0] Y,        // 8 terminales de salida principales
-    inout  wire [7:0] IO_BUS    // 8 terminales bidireccionales (Banderas / Bus expansión)
+    input  wire [3:0] A,
+    input  wire [3:0] B,
+    input  wire       M,
+    input  wire [1:0] S,
+    output wire [7:0] Y,
+    output wire [4:0] IO_BUS
 );
 
     // --- Cables internos de resultados aritméticos ---
@@ -269,17 +269,20 @@ module alu (
     // --- Control del Puerto Bidireccional de 8 bits (Tri-estado) ---
     // Cuando M = 0 (Aritmético): Exporta banderas de estado (Cout, Bout, Error Div, Residuo)
     // Cuando M = 1 (Lógico): Alta impedancia (8'bzzzzzzzz) para lectura externa
-    reg [7:0] flags_out;
-    always @(*) begin
-        case (S)
-            2'b00:   flags_out = {7'b0000000, cout_sum};
-            2'b01:   flags_out = {7'b0000000, bout_sub};
-            2'b10:   flags_out = 8'b00000000;
-            2'b11:   flags_out = {5'b00000, err_div, res_div_r};
-            default: flags_out = 8'b00000000;
-        endcase
-    end
+reg [2:0] flags_out;
 
-    assign IO_BUS = (M == 1'b0) ? flags_out : 8'bzzzz_zzzz;
+always @(*) begin
+    case (S)
+        2'b00: flags_out = {2'b00, cout_sum};
+        2'b01: flags_out = {2'b00, bout_sub};
+        2'b10: flags_out = 3'b000;
+        2'b11: flags_out = {err_div, res_div_r};
+        default: flags_out = 3'b000;
+    endcase
+end
+
+assign IO_BUS[2:0] = flags_out;
+assign IO_BUS[3] = 1'b0;
+assign IO_BUS[4] = 1'b1;
 
 endmodule

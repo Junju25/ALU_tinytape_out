@@ -1,0 +1,2203 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "user_project_wrapper")
+ (DATE "Fri Dec  4 04:02:01 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "2.4.0")
+ (DIVIDER .)
+ (VOLTAGE 1.600::1.600)
+ (PROCESS "1.000::1.000")
+ (TEMPERATURE 100.000::100.000)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "user_project_wrapper")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT io_in[18] mprj.input11.A (0.436:0.436:0.436) (0.436:0.436:0.436))
+    (INTERCONNECT io_in[17] mprj.input10.A (0.461:0.461:0.461) (0.460:0.460:0.460))
+    (INTERCONNECT io_in[16] mprj.input9.A (2.120:2.120:2.120) (2.119:2.119:2.119))
+    (INTERCONNECT io_in[16] io_oeb[27] (1.556:1.556:1.556) (1.556:1.556:1.556))
+    (INTERCONNECT io_in[16] io_oeb[28] (1.754:1.754:1.754) (1.753:1.753:1.753))
+    (INTERCONNECT io_in[16] io_oeb[29] (1.902:1.902:1.902) (1.902:1.902:1.902))
+    (INTERCONNECT io_in[16] io_oeb[30] (2.009:2.009:2.009) (2.009:2.009:2.009))
+    (INTERCONNECT io_in[16] io_oeb[31] (2.078:2.078:2.078) (2.077:2.077:2.077))
+    (INTERCONNECT io_in[15] mprj.input8.A (1.906:1.906:1.906) (1.905:1.905:1.905))
+    (INTERCONNECT io_in[14] mprj.input7.A (1.346:1.346:1.346) (1.345:1.345:1.345))
+    (INTERCONNECT io_in[13] mprj.input6.A (1.163:1.163:1.163) (1.162:1.162:1.162))
+    (INTERCONNECT io_in[12] mprj.input5.A (0.989:0.989:0.989) (0.989:0.989:0.989))
+    (INTERCONNECT io_in[11] mprj.input4.A (0.828:0.828:0.828) (0.828:0.828:0.828))
+    (INTERCONNECT io_in[10] mprj.input3.A (0.487:0.487:0.487) (0.486:0.486:0.486))
+    (INTERCONNECT io_in[9] mprj.input2.A (0.204:0.204:0.204) (0.204:0.204:0.204))
+    (INTERCONNECT io_in[8] mprj.input1.A (0.175:0.175:0.175) (0.175:0.175:0.175))
+    (INTERCONNECT mprj._111_.Y mprj._132_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._112_.Y mprj._117_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._112_.Y mprj._142_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._112_.Y mprj._218_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._113_.Y mprj._132_.B1 (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._113_.Y mprj._190_.S (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._113_.Y mprj._200_.S (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._113_.Y mprj._207_.S (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._113_.Y mprj._215_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._113_.Y mprj._216_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._113_.Y mprj._218_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._113_.Y mprj._226_.A (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._114_.Y mprj._134_.B1 (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._114_.Y mprj._145_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._114_.Y mprj._199_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._114_.Y mprj._210_.B (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._114_.Y mprj._227_.B1 (0.003:0.003:0.003) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._114_.Y mprj._228_.A1 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._114_.Y mprj._231_.A1 (0.003:0.003:0.003) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._115_.Y mprj._191_.B (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._115_.Y mprj._195_.C1 (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._115_.Y mprj._202_.C1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._115_.Y mprj._211_.C1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._115_.Y mprj._224_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._115_.Y mprj._228_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._116_.X mprj._127_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._117_.Y mprj._122_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._117_.Y mprj._133_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._117_.Y mprj._229_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._118_.X mprj._121_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._118_.X mprj._136_.B1_N (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._118_.X mprj._213_.A (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._118_.X mprj._221_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._119_.Y mprj._121_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._119_.Y mprj._136_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._119_.Y mprj._161_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._119_.Y mprj._213_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._119_.Y mprj._221_.B1_N (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._120_.Y mprj._121_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._120_.Y mprj._141_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._120_.Y mprj._213_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._120_.Y mprj._230_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._121_.X mprj._122_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._121_.X mprj._214_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._122_.Y mprj._123_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._122_.Y mprj._127_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._123_.Y mprj._207_.A0 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._124_.X mprj._126_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._124_.X mprj._137_.B1_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._124_.X mprj._204_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._125_.Y mprj._126_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._125_.Y mprj._137_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._125_.Y mprj._156_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._125_.Y mprj._165_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._125_.Y mprj._204_.B1_N (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._126_.Y mprj._127_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._126_.Y mprj._208_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._127_.Y mprj._131_.A_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._127_.Y mprj._200_.A0 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._128_.X mprj._130_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._128_.X mprj._138_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._128_.X mprj._170_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._128_.X mprj._184_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._129_.Y mprj._130_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._129_.Y mprj._139_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._129_.Y mprj._196_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._129_.Y mprj._197_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._130_.X mprj._131_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._130_.X mprj._201_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._131_.X mprj._132_.C1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._132_.X mprj._140_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._132_.X mprj._194_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._133_.Y mprj._134_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._134_.X mprj._140_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._134_.X mprj._195_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._135_.Y mprj._136_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._135_.Y mprj._226_.B (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._135_.Y mprj._231_.A2 (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._136_.X mprj._137_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._136_.X mprj._207_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._137_.X mprj._139_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._137_.X mprj._200_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._138_.Y mprj._139_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._138_.Y mprj._196_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._138_.Y mprj._197_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._139_.Y mprj._140_.C1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._139_.Y mprj._194_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._140_.X mprj.ANTENNA_output12_A.DIODE (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._140_.X mprj.output12.A (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._141_.X mprj._142_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._142_.Y mprj._143_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._142_.Y mprj._190_.A0 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._143_.X mprj.output13.A (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._144_.X mprj.ANTENNA_output14_A.DIODE (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._144_.X mprj.output14.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._145_.X mprj._186_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._145_.X mprj._188_.A_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._146_.Y mprj._152_.B1_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._146_.Y mprj._161_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._147_.X mprj._152_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._147_.X mprj._162_.A3 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._147_.X mprj._219_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._148_.X mprj._154_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._148_.X mprj._157_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._148_.X mprj._161_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._149_.Y mprj._151_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._150_.Y mprj._151_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._151_.X mprj._152_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._151_.X mprj._154_.B2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._151_.X mprj._157_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._152_.X mprj._153_.C (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._152_.X mprj._155_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._153_.X mprj._168_.S (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._153_.X mprj._169_.B2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._154_.Y mprj._155_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._155_.X mprj._156_.B (0.001:0.001:0.001) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._155_.X mprj._165_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._156_.Y mprj._166_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._157_.X mprj._158_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._157_.X mprj._159_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._158_.X mprj._160_.A_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._158_.X mprj._164_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._159_.X mprj._160_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._159_.X mprj._164_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._160_.X mprj._177_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._161_.Y mprj._162_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._162_.X mprj._163_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._162_.X mprj._209_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._163_.X mprj._164_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._163_.X mprj._177_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._163_.X mprj._210_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._164_.X mprj._166_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._164_.X mprj._175_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._165_.X mprj._166_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._165_.X mprj._175_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._166_.Y mprj._169_.A1_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._166_.Y mprj._172_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._167_.Y mprj._168_.A0 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._168_.X mprj._169_.A2_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._168_.X mprj._172_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._169_.X mprj._170_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._169_.X mprj._184_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._170_.Y mprj._186_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._171_.Y mprj._182_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._172_.X mprj._173_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._172_.X mprj._181_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._172_.X mprj._182_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._173_.X mprj._183_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._174_.Y mprj._179_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._175_.X mprj._176_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._175_.X mprj._179_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._176_.X mprj._180_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._177_.X mprj._178_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._177_.X mprj._198_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._178_.X mprj._180_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._178_.X mprj._192_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._178_.X mprj._193_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._178_.X mprj._199_.C (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._179_.Y mprj._180_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._179_.Y mprj._192_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._179_.Y mprj._193_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._180_.X mprj._183_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._180_.X mprj._189_.A (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._181_.X mprj._183_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._182_.X mprj._189_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._183_.Y mprj._185_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._183_.Y mprj._187_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._184_.Y mprj._185_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._184_.Y mprj._187_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._185_.X mprj._186_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._185_.X mprj._188_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._186_.Y mprj.ANTENNA_output22_A.DIODE (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._186_.Y mprj.output22.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._187_.Y mprj._188_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._188_.X mprj.ANTENNA_output21_A.DIODE (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._188_.X mprj.output21.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._189_.Y mprj._190_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._190_.X mprj._191_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._191_.X mprj.ANTENNA_output20_A.DIODE (0.003:0.003:0.003) (0.002:0.002:0.002))
+    (INTERCONNECT mprj._191_.X mprj.output20.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._192_.Y mprj._193_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._193_.X mprj._195_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._194_.X mprj._195_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._195_.X mprj.ANTENNA_output19_A.DIODE (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._195_.X mprj.output19.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj._196_.Y mprj._203_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._197_.X mprj._203_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._198_.Y mprj._199_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._199_.X mprj._202_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._200_.X mprj._201_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._201_.Y mprj._202_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._202_.X mprj._203_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._203_.Y mprj.ANTENNA_output18_A.DIODE (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj._203_.Y mprj.output18.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj._204_.Y mprj._205_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._204_.Y mprj._206_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._205_.Y mprj._206_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._206_.Y mprj._212_.A (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._207_.X mprj._208_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._208_.Y mprj._211_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._209_.Y mprj._210_.D (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._210_.X mprj._211_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._211_.X mprj._212_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._212_.Y mprj.ANTENNA_output17_A.DIODE (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj._212_.Y mprj.output17.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj._213_.Y mprj._214_.B (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._214_.X mprj._215_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._214_.X mprj._216_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._215_.Y mprj._220_.B2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._216_.X mprj._220_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._217_.Y mprj._219_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._218_.X mprj._219_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._219_.X mprj._220_.A2_N (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._220_.X mprj._224_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._221_.X mprj._222_.B (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT mprj._221_.X mprj._223_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._222_.Y mprj._224_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._223_.X mprj._224_.B2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._224_.X mprj.ANTENNA_output16_A.DIODE (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj._224_.X mprj.output16.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj._225_.X mprj._227_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._225_.X mprj._228_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._225_.X mprj._231_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._226_.Y mprj._227_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._226_.Y mprj._228_.A3 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._227_.Y mprj._232_.A1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._228_.X mprj._232_.A2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._229_.X mprj._230_.C (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._230_.X mprj._232_.B1 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._231_.X mprj._232_.B2 (0.000:0.000:0.000) (0.000:0.000:0.000))
+    (INTERCONNECT mprj._232_.X mprj.ANTENNA_output15_A.DIODE (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj._232_.X mprj.output15.A (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[26] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[19] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[20] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[21] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[22] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[23] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[24] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_oeb[25] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[0] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[10] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[11] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[12] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[13] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[14] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[15] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[16] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[17] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[18] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[1] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[2] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[30] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[31] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[32] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[33] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[34] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[35] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[36] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[37] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[3] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[4] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[5] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[6] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[7] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[8] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO io_out[9] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[0] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[100] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[101] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[102] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[103] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[104] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[105] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[106] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[107] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[108] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[109] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[10] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[110] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[111] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[112] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[113] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[114] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[115] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[116] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[117] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[118] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[119] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[11] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[120] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[121] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[122] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[123] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[124] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[125] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[126] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[127] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[12] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[13] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[14] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[15] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[16] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[17] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[18] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[19] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[1] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[20] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[21] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[22] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[23] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[24] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[25] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[26] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[27] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[28] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[29] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[2] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[30] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[31] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[32] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[33] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[34] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[35] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[36] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[37] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[38] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[39] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[3] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[40] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[41] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[42] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[43] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[44] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[45] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[46] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[47] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[48] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[49] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[4] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[50] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[51] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[52] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[53] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[54] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[55] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[56] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[57] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[58] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[59] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[5] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[60] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[61] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[62] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[63] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[64] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[65] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[66] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[67] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[68] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[69] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[6] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[70] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[71] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[72] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[73] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[74] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[75] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[76] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[77] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[78] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[79] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[7] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[80] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[81] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[82] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[83] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[84] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[85] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[86] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[87] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[88] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[89] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[8] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[90] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[91] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[92] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[93] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[94] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[95] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[96] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[97] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[98] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[99] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO la_data_out[9] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO user_irq[0] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO user_irq[1] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO user_irq[2] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_ack_o (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[0] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[10] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[11] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[12] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[13] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[14] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[15] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[16] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[17] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[18] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[19] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[1] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[20] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[21] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[22] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[23] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[24] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[25] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[26] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[27] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[28] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[29] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[2] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[30] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[31] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[3] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[4] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[5] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[6] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[7] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[8] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_24.LO wbs_dat_o[9] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[37] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[0] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[10] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[11] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[12] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[13] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[14] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[15] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[16] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[17] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[18] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[1] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[2] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[32] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[33] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[34] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[35] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[36] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[3] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[4] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[5] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[6] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[7] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[8] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.alu_25.HI io_oeb[9] (0.000:0.000:0.000))
+    (INTERCONNECT mprj.fanout23.X mprj._114_.A (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.fanout23.X mprj._140_.A1 (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.fanout23.X mprj._143_.B (0.005:0.005:0.005) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.fanout23.X mprj._144_.D (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.fanout23.X mprj._191_.A (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.fanout23.X mprj._194_.B1 (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.fanout23.X mprj._196_.B1 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.fanout23.X mprj._197_.A1 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.fanout23.X mprj._205_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.fanout23.X mprj._206_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.fanout23.X mprj._211_.A1 (0.004:0.004:0.004) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.fanout23.X mprj._216_.B1 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.fanout23.X mprj._220_.A1_N (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.fanout23.X mprj._222_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.fanout23.X mprj._223_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.fanout23.X mprj._230_.A (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__120__A_N.DIODE (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__134__A1.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__135__B.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__147__D.DIODE (0.009:0.009:0.009) (0.009:0.009:0.009))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__148__A2.DIODE (0.010:0.010:0.010) (0.009:0.009:0.009))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__163__B.DIODE (0.012:0.012:0.012) (0.011:0.011:0.011))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__178__B.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__198__A2.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__209__A2.DIODE (0.012:0.012:0.012) (0.011:0.011:0.011))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__217__B1.DIODE (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.input1.X mprj.ANTENNA__225__B.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj._120_.A_N (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.input1.X mprj._134_.A1 (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj._135_.B (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj._147_.D (0.008:0.008:0.008) (0.008:0.008:0.008))
+    (INTERCONNECT mprj.input1.X mprj._148_.A2 (0.011:0.011:0.011) (0.010:0.010:0.010))
+    (INTERCONNECT mprj.input1.X mprj._163_.B (0.012:0.012:0.012) (0.011:0.011:0.011))
+    (INTERCONNECT mprj.input1.X mprj._178_.B (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj._198_.A2 (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input1.X mprj._209_.A2 (0.012:0.012:0.012) (0.011:0.011:0.011))
+    (INTERCONNECT mprj.input1.X mprj._217_.B1 (0.009:0.009:0.009) (0.009:0.009:0.009))
+    (INTERCONNECT mprj.input1.X mprj._225_.B (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__113__A.DIODE (0.015:0.015:0.015) (0.015:0.015:0.015))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__134__A2.DIODE (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__138__A.DIODE (0.014:0.014:0.014) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__143__A.DIODE (0.017:0.017:0.017) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__144__C.DIODE (0.017:0.017:0.017) (0.016:0.016:0.016))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__145__A.DIODE (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__192__B1.DIODE (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__199__A.DIODE (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__204__A1.DIODE (0.015:0.015:0.015) (0.015:0.015:0.015))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__210__A.DIODE (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__219__A1.DIODE (0.018:0.018:0.018) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__221__A1.DIODE (0.016:0.016:0.016) (0.016:0.016:0.016))
+    (INTERCONNECT mprj.input10.X mprj.ANTENNA__229__S.DIODE (0.017:0.017:0.017) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj._113_.A (0.015:0.015:0.015) (0.015:0.015:0.015))
+    (INTERCONNECT mprj.input10.X mprj._134_.A2 (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj._138_.A (0.014:0.014:0.014) (0.013:0.013:0.013))
+    (INTERCONNECT mprj.input10.X mprj._143_.A (0.017:0.017:0.017) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj._144_.C (0.017:0.017:0.017) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj._145_.A (0.012:0.012:0.012) (0.012:0.012:0.012))
+    (INTERCONNECT mprj.input10.X mprj._192_.B1 (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj._199_.A (0.015:0.015:0.015) (0.014:0.014:0.014))
+    (INTERCONNECT mprj.input10.X mprj._204_.A1 (0.016:0.016:0.016) (0.015:0.015:0.015))
+    (INTERCONNECT mprj.input10.X mprj._210_.A (0.015:0.015:0.015) (0.015:0.015:0.015))
+    (INTERCONNECT mprj.input10.X mprj._219_.A1 (0.018:0.018:0.018) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input10.X mprj._221_.A1 (0.017:0.017:0.017) (0.016:0.016:0.016))
+    (INTERCONNECT mprj.input10.X mprj._229_.S (0.017:0.017:0.017) (0.017:0.017:0.017))
+    (INTERCONNECT mprj.input11.X mprj.ANTENNA__202__A1.DIODE (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input11.X mprj.ANTENNA_fanout23_A.DIODE (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input11.X mprj._202_.A1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input11.X mprj.fanout23.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input2.X mprj._112_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input2.X mprj._118_.B (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input2.X mprj._119_.B (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input2.X mprj._147_.B (0.005:0.005:0.005) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input2.X mprj._148_.C1 (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input2.X mprj._158_.B (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input2.X mprj._159_.A2 (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input2.X mprj._174_.B (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input2.X mprj._176_.B (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input2.X mprj._217_.A1 (0.006:0.006:0.006) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input3.X mprj._116_.A_N (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input3.X mprj._124_.B (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input3.X mprj._125_.B (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input3.X mprj._146_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input3.X mprj._148_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input3.X mprj._149_.A (0.004:0.004:0.004) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input3.X mprj._162_.A1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input3.X mprj._171_.B (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input3.X mprj._173_.B (0.006:0.006:0.006) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input3.X mprj._181_.A2 (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input4.X mprj._111_.A (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input4.X mprj._128_.B (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input4.X mprj._129_.B (0.006:0.006:0.006) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input4.X mprj._150_.A (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input4.X mprj._153_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input4.X mprj._154_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input4.X mprj._155_.A1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input4.X mprj._167_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input5.X mprj._120_.B (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._133_.A (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input5.X mprj._135_.A (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input5.X mprj._141_.A0 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._144_.B_N (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._146_.B (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input5.X mprj._147_.C (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._148_.B1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input5.X mprj._150_.B (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input5.X mprj._162_.A2 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input5.X mprj._215_.A1 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._216_.A1 (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input5.X mprj._217_.A2 (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._218_.A2 (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._225_.A (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input5.X mprj._229_.A0 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input6.X mprj._117_.A (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._118_.A (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._119_.A (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input6.X mprj._141_.S (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._144_.A_N (0.008:0.008:0.008) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._147_.A (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._148_.D1 (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input6.X mprj._149_.B (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input6.X mprj._153_.B (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input6.X mprj._154_.A2 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input6.X mprj._155_.A2 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input6.X mprj._217_.B2 (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input6.X mprj._219_.B2 (0.007:0.007:0.007) (0.007:0.007:0.007))
+    (INTERCONNECT mprj.input7.X mprj._116_.B (0.005:0.005:0.005) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._124_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._125_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._158_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._159_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._163_.A (0.005:0.005:0.005) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input7.X mprj._167_.B (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input7.X mprj._168_.A1 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input7.X mprj._169_.B1 (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT mprj.input7.X mprj._209_.A1 (0.005:0.005:0.005) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._128_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input8.X mprj._129_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input8.X mprj._132_.A1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input8.X mprj._171_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._173_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._174_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._176_.A (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._178_.A (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input8.X mprj._181_.A1 (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input8.X mprj._198_.A1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input9.X mprj._115_.A (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input9.X mprj._145_.C (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT mprj.input9.X mprj._197_.B1 (0.005:0.005:0.005) (0.005:0.005:0.005))
+    (INTERCONNECT mprj.input9.X mprj._205_.B1 (0.006:0.006:0.006) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input9.X mprj._223_.B1 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.input9.X mprj._231_.B1 (0.007:0.007:0.007) (0.006:0.006:0.006))
+    (INTERCONNECT mprj.output12.X io_out[27] (0.732:0.732:0.732) (0.734:0.734:0.734))
+    (INTERCONNECT mprj.output13.X io_out[28] (0.640:0.640:0.640) (0.642:0.642:0.642))
+    (INTERCONNECT mprj.output14.X io_out[29] (0.548:0.548:0.548) (0.548:0.548:0.548))
+    (INTERCONNECT mprj.output15.X io_out[19] (1.910:1.910:1.910) (1.882:1.882:1.882))
+    (INTERCONNECT mprj.output16.X io_out[20] (1.605:1.605:1.605) (1.615:1.615:1.615))
+    (INTERCONNECT mprj.output17.X io_out[21] (1.742:1.742:1.742) (1.711:1.711:1.711))
+    (INTERCONNECT mprj.output18.X io_out[22] (1.386:1.386:1.386) (1.403:1.403:1.403))
+    (INTERCONNECT mprj.output19.X io_out[23] (1.137:1.137:1.137) (1.131:1.131:1.131))
+    (INTERCONNECT mprj.output20.X io_out[24] (0.370:0.370:0.370) (0.365:0.365:0.365))
+    (INTERCONNECT mprj.output21.X io_out[25] (0.330:0.330:0.330) (0.325:0.325:0.325))
+    (INTERCONNECT mprj.output22.X io_out[26] (0.238:0.238:0.238) (0.236:0.236:0.236))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._111_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.114:0.115:0.116) (0.113:0.114:0.114))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._112_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.142:0.142:0.143) (0.133:0.134:0.134))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._113_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.291:0.292:0.294) (0.278:0.278:0.279))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._114_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.230:0.230:0.230) (0.218:0.218:0.218))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._115_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.266:0.267:0.269) (0.231:0.232:0.233))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and2b_1")
+  (INSTANCE mprj._116_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N X (0.432:0.434:0.436) (0.433:0.434:0.436))
+    (IOPATH B X (0.328:0.329:0.330) (0.404:0.406:0.408))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._117_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.236:0.237:0.239) (0.268:0.269:0.270))
+    (IOPATH B Y (0.178:0.179:0.179) (0.202:0.202:0.202))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or2_1")
+  (INSTANCE mprj._118_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.371:0.372:0.373) (0.672:0.673:0.675))
+    (IOPATH B X (0.351:0.352:0.352) (0.615:0.616:0.617))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_2")
+  (INSTANCE mprj._119_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.236:0.237:0.239) (0.251:0.252:0.253))
+    (IOPATH B Y (0.229:0.230:0.231) (0.241:0.241:0.242))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2b_1")
+  (INSTANCE mprj._120_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N Y (0.378:0.379:0.379) (0.491:0.492:0.492))
+    (IOPATH B Y (0.291:0.293:0.294) (0.308:0.309:0.310))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._121_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.298:0.298:0.298) (0.362:0.363:0.363))
+    (IOPATH A2 X (0.281:0.282:0.283) (0.381:0.383:0.385))
+    (IOPATH B1 X (0.234:0.234:0.234) (0.366:0.367:0.368))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._122_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.211:0.214:0.217) (0.215:0.216:0.216))
+    (IOPATH B Y (0.173:0.173:0.174) (0.191:0.192:0.193))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__inv_2")
+  (INSTANCE mprj._123_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.093:0.094:0.094) (0.074:0.075:0.075))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or2_1")
+  (INSTANCE mprj._124_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.348:0.349:0.350) (0.642:0.644:0.645))
+    (IOPATH B X (0.312:0.314:0.315) (0.583:0.584:0.586))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_2")
+  (INSTANCE mprj._125_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.257:0.259:0.260) (0.286:0.287:0.287))
+    (IOPATH B Y (0.247:0.249:0.251) (0.258:0.259:0.260))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._126_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.188:0.188:0.188) (0.199:0.199:0.199))
+    (IOPATH B Y (0.211:0.214:0.218) (0.210:0.212:0.213))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._127_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.316:0.317:0.317) (0.190:0.191:0.191))
+    (IOPATH A2 Y (0.330:0.331:0.331) (0.190:0.191:0.193))
+    (IOPATH B1 Y (0.260:0.260:0.260) (0.099:0.099:0.099))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and2_1")
+  (INSTANCE mprj._128_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.444:0.445:0.445) (0.443:0.445:0.446))
+    (IOPATH B X (0.432:0.433:0.433) (0.462:0.464:0.465))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+  (INSTANCE mprj._129_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.436:0.437:0.439) (0.252:0.253:0.254))
+    (IOPATH B Y (0.394:0.395:0.397) (0.226:0.227:0.228))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or2_1")
+  (INSTANCE mprj._130_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.279:0.280:0.280) (0.570:0.571:0.571))
+    (IOPATH B X (0.328:0.328:0.328) (0.526:0.528:0.531))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and2b_1")
+  (INSTANCE mprj._131_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N X (0.364:0.379:0.395) (0.421:0.424:0.427))
+    (IOPATH B X (0.245:0.245:0.245) (0.341:0.341:0.341))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a211o_1")
+  (INSTANCE mprj._132_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.367:0.367:0.368) (0.591:0.592:0.593))
+    (IOPATH A2 X (0.266:0.267:0.267) (0.569:0.569:0.569))
+    (IOPATH B1 X (0.278:0.278:0.278) (0.575:0.575:0.575))
+    (IOPATH C1 X (0.193:0.193:0.193) (0.463:0.464:0.464))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._133_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.164:0.165:0.166) (0.181:0.182:0.183))
+    (IOPATH B Y (0.161:0.163:0.166) (0.150:0.151:0.151))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._134_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.391:0.392:0.392) (0.412:0.413:0.413))
+    (IOPATH A2 X (0.429:0.429:0.430) (0.454:0.456:0.457))
+    (IOPATH A3 X (0.340:0.340:0.341) (0.414:0.419:0.424))
+    (IOPATH B1 X (0.256:0.256:0.256) (0.382:0.382:0.382))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._135_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.230:0.232:0.233) (0.260:0.261:0.262))
+    (IOPATH B Y (0.245:0.245:0.246) (0.270:0.271:0.271))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21bo_1")
+  (INSTANCE mprj._136_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.273:0.274:0.276) (0.374:0.376:0.379))
+    (IOPATH A2 X (0.276:0.277:0.278) (0.411:0.412:0.413))
+    (IOPATH B1_N X (0.427:0.428:0.428) (0.456:0.456:0.456))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21bo_1")
+  (INSTANCE mprj._137_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.278:0.279:0.281) (0.380:0.383:0.386))
+    (IOPATH A2 X (0.246:0.247:0.248) (0.367:0.367:0.368))
+    (IOPATH B1_N X (0.410:0.410:0.410) (0.430:0.431:0.431))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+  (INSTANCE mprj._138_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.370:0.371:0.373) (0.251:0.252:0.252))
+    (IOPATH B Y (0.320:0.320:0.321) (0.187:0.187:0.187))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o21ai_1")
+  (INSTANCE mprj._139_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.336:0.338:0.341) (0.308:0.308:0.309))
+    (IOPATH A2 Y (0.293:0.294:0.294) (0.170:0.170:0.171))
+    (IOPATH B1 Y (0.207:0.215:0.222) (0.274:0.275:0.275))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o211a_1")
+  (INSTANCE mprj._140_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.547:0.547:0.547) (0.567:0.567:0.567))
+    (IOPATH A2 X (0.442:0.444:0.445) (0.523:0.524:0.525))
+    (IOPATH B1 X (0.470:0.472:0.474) (0.354:0.355:0.356))
+    (IOPATH C1 X (0.493:0.506:0.518) (0.345:0.356:0.366))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._141_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.312:0.313:0.314) (0.684:0.685:0.687))
+    (IOPATH A1 X (0.298:0.298:0.299) (0.712:0.712:0.713))
+    (IOPATH S X (0.449:0.451:0.452) (0.766:0.767:0.767))
+    (IOPATH S X (0.319:0.320:0.321) (0.743:0.744:0.745))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+  (INSTANCE mprj._142_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.401:0.401:0.401) (0.156:0.156:0.156))
+    (IOPATH B Y (0.390:0.390:0.391) (0.139:0.141:0.142))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._143_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.532:0.533:0.533) (0.455:0.457:0.459))
+    (IOPATH B X (0.501:0.501:0.501) (0.469:0.469:0.469))
+    (IOPATH C X (0.558:0.558:0.558) (0.486:0.488:0.490))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and4bb_1")
+  (INSTANCE mprj._144_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N X (0.795:0.797:0.798) (0.586:0.587:0.588))
+    (IOPATH B_N X (0.836:0.838:0.839) (0.652:0.653:0.654))
+    (IOPATH C X (0.709:0.709:0.709) (0.600:0.602:0.604))
+    (IOPATH D X (0.692:0.692:0.692) (0.593:0.593:0.593))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or3_1")
+  (INSTANCE mprj._145_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.352:0.352:0.353) (0.966:0.968:0.969))
+    (IOPATH B X (0.286:0.286:0.286) (0.888:0.888:0.888))
+    (IOPATH C X (0.318:0.318:0.319) (0.845:0.847:0.848))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._146_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.164:0.166:0.168) (0.190:0.191:0.193))
+    (IOPATH B Y (0.202:0.203:0.204) (0.216:0.217:0.218))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and4_1")
+  (INSTANCE mprj._147_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.534:0.535:0.536) (0.443:0.444:0.446))
+    (IOPATH B X (0.540:0.541:0.541) (0.474:0.475:0.476))
+    (IOPATH C X (0.571:0.572:0.573) (0.531:0.532:0.534))
+    (IOPATH D X (0.587:0.588:0.588) (0.554:0.555:0.556))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o2111a_1")
+  (INSTANCE mprj._148_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.576:0.577:0.578) (0.541:0.543:0.544))
+    (IOPATH A2 X (0.543:0.543:0.544) (0.544:0.545:0.546))
+    (IOPATH B1 X (0.574:0.575:0.575) (0.383:0.384:0.386))
+    (IOPATH C1 X (0.537:0.538:0.538) (0.342:0.343:0.344))
+    (IOPATH D1 X (0.527:0.528:0.529) (0.344:0.346:0.347))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._149_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.207:0.208:0.210) (0.235:0.237:0.238))
+    (IOPATH B Y (0.240:0.242:0.243) (0.259:0.260:0.261))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._150_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.208:0.210:0.211) (0.251:0.252:0.253))
+    (IOPATH B Y (0.231:0.232:0.233) (0.249:0.250:0.251))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_2")
+  (INSTANCE mprj._151_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.373:0.373:0.374) (0.205:0.206:0.207))
+    (IOPATH A X (0.337:0.338:0.340) (0.381:0.381:0.382))
+    (IOPATH B X (0.328:0.330:0.332) (0.186:0.188:0.189))
+    (IOPATH B X (0.343:0.344:0.346) (0.328:0.330:0.332))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21bo_1")
+  (INSTANCE mprj._152_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.313:0.313:0.313) (0.374:0.376:0.378))
+    (IOPATH A2 X (0.323:0.327:0.332) (0.388:0.397:0.406))
+    (IOPATH B1_N X (0.409:0.409:0.410) (0.419:0.421:0.424))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._153_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.400:0.401:0.402) (0.377:0.378:0.380))
+    (IOPATH B X (0.399:0.400:0.401) (0.427:0.429:0.430))
+    (IOPATH C X (0.359:0.360:0.360) (0.400:0.400:0.401))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a22oi_1")
+  (INSTANCE mprj._154_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.343:0.344:0.346) (0.266:0.266:0.267))
+    (IOPATH A2 Y (0.373:0.374:0.376) (0.256:0.257:0.259))
+    (IOPATH B1 Y (0.267:0.271:0.274) (0.189:0.190:0.191))
+    (IOPATH B2 Y (0.278:0.287:0.296) (0.207:0.212:0.216))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._155_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.418:0.419:0.419) (0.418:0.420:0.421))
+    (IOPATH A2 X (0.424:0.425:0.426) (0.475:0.476:0.477))
+    (IOPATH A3 X (0.381:0.381:0.382) (0.442:0.443:0.443))
+    (IOPATH B1 X (0.297:0.300:0.304) (0.402:0.406:0.409))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+  (INSTANCE mprj._156_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.238:0.241:0.244) (0.140:0.142:0.143))
+    (IOPATH B Y (0.178:0.179:0.179) (0.108:0.110:0.112))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._157_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.338:0.342:0.345) (0.212:0.213:0.214))
+    (IOPATH A X (0.358:0.359:0.360) (0.340:0.344:0.347))
+    (IOPATH B X (0.290:0.299:0.308) (0.224:0.229:0.234))
+    (IOPATH B X (0.382:0.386:0.389) (0.294:0.303:0.312))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._158_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.397:0.397:0.398) (0.379:0.381:0.382))
+    (IOPATH B X (0.375:0.375:0.376) (0.397:0.398:0.399))
+    (IOPATH C X (0.392:0.395:0.399) (0.387:0.401:0.415))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._159_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.321:0.321:0.322) (0.369:0.371:0.372))
+    (IOPATH A2 X (0.298:0.298:0.299) (0.378:0.378:0.379))
+    (IOPATH B1 X (0.236:0.239:0.242) (0.305:0.316:0.328))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and2b_1")
+  (INSTANCE mprj._160_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N X (0.399:0.401:0.402) (0.397:0.397:0.397))
+    (IOPATH B X (0.264:0.265:0.266) (0.342:0.342:0.343))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._161_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.258:0.260:0.262) (0.165:0.166:0.168))
+    (IOPATH A2 Y (0.263:0.263:0.264) (0.149:0.151:0.153))
+    (IOPATH B1 Y (0.221:0.225:0.228) (0.127:0.128:0.129))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._162_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.348:0.349:0.350) (0.377:0.378:0.380))
+    (IOPATH A2 X (0.387:0.388:0.389) (0.449:0.450:0.452))
+    (IOPATH A3 X (0.374:0.374:0.374) (0.429:0.431:0.434))
+    (IOPATH B1 X (0.226:0.230:0.235) (0.350:0.355:0.360))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._163_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.476:0.477:0.478) (0.432:0.434:0.435))
+    (IOPATH B X (0.482:0.482:0.482) (0.482:0.483:0.483))
+    (IOPATH C X (0.421:0.423:0.425) (0.437:0.437:0.438))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._164_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.266:0.268:0.269) (0.331:0.332:0.332))
+    (IOPATH A2 X (0.321:0.322:0.322) (0.386:0.387:0.389))
+    (IOPATH B1 X (0.212:0.212:0.212) (0.324:0.325:0.326))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._165_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.414:0.417:0.421) (0.229:0.230:0.231))
+    (IOPATH A X (0.399:0.400:0.402) (0.384:0.387:0.390))
+    (IOPATH B X (0.342:0.343:0.343) (0.204:0.206:0.208))
+    (IOPATH B X (0.392:0.394:0.396) (0.315:0.316:0.317))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._166_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.338:0.338:0.339) (0.201:0.202:0.203))
+    (IOPATH A2 Y (0.363:0.374:0.386) (0.279:0.283:0.287))
+    (IOPATH B1 Y (0.302:0.305:0.307) (0.141:0.141:0.142))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._167_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.134:0.135:0.137) (0.162:0.163:0.163))
+    (IOPATH B Y (0.159:0.160:0.161) (0.173:0.174:0.174))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._168_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.274:0.276:0.278) (0.683:0.686:0.688))
+    (IOPATH A1 X (0.375:0.375:0.376) (0.760:0.761:0.762))
+    (IOPATH S X (0.431:0.432:0.434) (0.767:0.768:0.768))
+    (IOPATH S X (0.310:0.310:0.310) (0.746:0.747:0.748))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a2bb2o_1")
+  (INSTANCE mprj._169_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1_N X (0.616:0.633:0.650) (0.781:0.783:0.786))
+    (IOPATH A2_N X (0.612:0.612:0.612) (0.716:0.717:0.718))
+    (IOPATH B1 X (0.433:0.434:0.435) (0.751:0.752:0.754))
+    (IOPATH B2 X (0.357:0.358:0.358) (0.640:0.641:0.642))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._170_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.174:0.174:0.175) (0.218:0.218:0.218))
+    (IOPATH B Y (0.201:0.202:0.203) (0.209:0.210:0.211))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._171_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.196:0.197:0.198) (0.226:0.226:0.227))
+    (IOPATH B Y (0.173:0.175:0.177) (0.191:0.192:0.194))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._172_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.429:0.447:0.464) (0.296:0.299:0.302))
+    (IOPATH A X (0.493:0.496:0.499) (0.360:0.376:0.393))
+    (IOPATH B X (0.418:0.418:0.419) (0.221:0.222:0.224))
+    (IOPATH B X (0.442:0.443:0.444) (0.350:0.350:0.350))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._173_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.382:0.383:0.384) (0.375:0.377:0.378))
+    (IOPATH B X (0.350:0.351:0.352) (0.379:0.381:0.382))
+    (IOPATH C X (0.409:0.413:0.416) (0.385:0.405:0.425))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._174_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.191:0.192:0.193) (0.220:0.220:0.221))
+    (IOPATH B Y (0.169:0.170:0.171) (0.188:0.189:0.189))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._175_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.377:0.377:0.378) (0.208:0.209:0.210))
+    (IOPATH A X (0.376:0.377:0.378) (0.348:0.349:0.349))
+    (IOPATH B X (0.347:0.358:0.369) (0.276:0.280:0.285))
+    (IOPATH B X (0.449:0.452:0.455) (0.319:0.330:0.341))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._176_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.377:0.378:0.379) (0.371:0.373:0.375))
+    (IOPATH B X (0.347:0.348:0.348) (0.376:0.377:0.378))
+    (IOPATH C X (0.383:0.386:0.390) (0.374:0.393:0.412))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._177_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.289:0.290:0.290) (0.158:0.158:0.158))
+    (IOPATH A X (0.285:0.285:0.285) (0.312:0.312:0.312))
+    (IOPATH B X (0.278:0.280:0.281) (0.193:0.194:0.194))
+    (IOPATH B X (0.339:0.340:0.340) (0.301:0.303:0.304))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._178_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.472:0.473:0.473) (0.437:0.439:0.440))
+    (IOPATH B X (0.469:0.469:0.470) (0.473:0.474:0.474))
+    (IOPATH C X (0.447:0.451:0.454) (0.429:0.439:0.449))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_1")
+  (INSTANCE mprj._179_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.294:0.295:0.296) (0.308:0.315:0.322))
+    (IOPATH A Y (0.441:0.447:0.453) (0.230:0.231:0.232))
+    (IOPATH B Y (0.367:0.371:0.375) (0.299:0.317:0.335))
+    (IOPATH B Y (0.413:0.429:0.445) (0.289:0.294:0.298))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._180_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.311:0.311:0.312) (0.355:0.356:0.357))
+    (IOPATH A2 X (0.313:0.356:0.399) (0.405:0.409:0.413))
+    (IOPATH B1 X (0.204:0.204:0.205) (0.321:0.322:0.323))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._181_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.304:0.304:0.305) (0.358:0.360:0.361))
+    (IOPATH A2 X (0.271:0.272:0.273) (0.355:0.356:0.358))
+    (IOPATH B1 X (0.251:0.254:0.257) (0.296:0.312:0.328))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xor2_1")
+  (INSTANCE mprj._182_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.303:0.309:0.315) (0.165:0.166:0.167))
+    (IOPATH A X (0.290:0.292:0.293) (0.325:0.331:0.336))
+    (IOPATH B X (0.276:0.292:0.308) (0.262:0.267:0.271))
+    (IOPATH B X (0.392:0.395:0.398) (0.299:0.315:0.331))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._183_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.336:0.336:0.337) (0.203:0.204:0.206))
+    (IOPATH A2 Y (0.340:0.341:0.341) (0.185:0.186:0.186))
+    (IOPATH B1 Y (0.303:0.304:0.305) (0.111:0.111:0.112))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_1")
+  (INSTANCE mprj._184_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.292:0.292:0.292) (0.280:0.281:0.281))
+    (IOPATH A Y (0.346:0.346:0.347) (0.229:0.229:0.229))
+    (IOPATH B Y (0.277:0.278:0.279) (0.285:0.285:0.286))
+    (IOPATH B Y (0.330:0.331:0.332) (0.197:0.197:0.198))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or2_1")
+  (INSTANCE mprj._185_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.320:0.323:0.327) (0.562:0.578:0.593))
+    (IOPATH B X (0.240:0.274:0.308) (0.535:0.539:0.543))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_2")
+  (INSTANCE mprj._186_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.507:0.509:0.510) (0.234:0.236:0.238))
+    (IOPATH A2 Y (0.517:0.517:0.517) (0.250:0.250:0.250))
+    (IOPATH B1 Y (0.481:0.481:0.481) (0.147:0.147:0.148))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._187_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.086:0.101:0.116) (0.159:0.162:0.164))
+    (IOPATH B Y (0.109:0.113:0.117) (0.108:0.135:0.161))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3b_1")
+  (INSTANCE mprj._188_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A_N X (0.664:0.664:0.664) (0.513:0.514:0.514))
+    (IOPATH B X (0.528:0.528:0.529) (0.503:0.503:0.503))
+    (IOPATH C X (0.510:0.513:0.516) (0.491:0.499:0.508))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_1")
+  (INSTANCE mprj._189_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.224:0.225:0.227) (0.228:0.228:0.229))
+    (IOPATH A Y (0.258:0.259:0.259) (0.159:0.160:0.162))
+    (IOPATH B Y (0.254:0.258:0.262) (0.208:0.225:0.243))
+    (IOPATH B Y (0.220:0.236:0.252) (0.172:0.176:0.180))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._190_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.355:0.355:0.356) (0.636:0.637:0.639))
+    (IOPATH A1 X (0.223:0.248:0.272) (0.638:0.641:0.644))
+    (IOPATH S X (0.421:0.421:0.421) (0.750:0.750:0.750))
+    (IOPATH S X (0.303:0.303:0.303) (0.716:0.716:0.716))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._191_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.566:0.566:0.566) (0.472:0.472:0.472))
+    (IOPATH B X (0.553:0.553:0.553) (0.511:0.512:0.512))
+    (IOPATH C X (0.514:0.516:0.518) (0.521:0.521:0.521))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._192_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.237:0.238:0.240) (0.175:0.175:0.175))
+    (IOPATH A2 Y (0.282:0.286:0.290) (0.176:0.218:0.260))
+    (IOPATH B1 Y (0.252:0.254:0.255) (0.171:0.172:0.172))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o21a_1")
+  (INSTANCE mprj._193_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.303:0.303:0.303) (0.375:0.376:0.377))
+    (IOPATH A2 X (0.265:0.305:0.344) (0.368:0.372:0.375))
+    (IOPATH B1 X (0.277:0.282:0.287) (0.218:0.223:0.229))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._194_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.221:0.223:0.224) (0.305:0.306:0.307))
+    (IOPATH A2 X (0.276:0.287:0.298) (0.343:0.352:0.361))
+    (IOPATH B1 X (0.220:0.220:0.220) (0.311:0.311:0.311))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o211a_1")
+  (INSTANCE mprj._195_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.535:0.537:0.539) (0.576:0.577:0.578))
+    (IOPATH A2 X (0.483:0.484:0.484) (0.542:0.544:0.545))
+    (IOPATH B1 X (0.499:0.500:0.501) (0.376:0.377:0.377))
+    (IOPATH C1 X (0.533:0.533:0.533) (0.384:0.384:0.384))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o21ai_1")
+  (INSTANCE mprj._196_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.295:0.297:0.299) (0.282:0.282:0.283))
+    (IOPATH A2 Y (0.261:0.267:0.274) (0.227:0.227:0.227))
+    (IOPATH B1 Y (0.200:0.200:0.200) (0.230:0.230:0.230))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o31a_1")
+  (INSTANCE mprj._197_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.371:0.371:0.371) (0.616:0.616:0.616))
+    (IOPATH A2 X (0.398:0.398:0.398) (0.576:0.578:0.581))
+    (IOPATH A3 X (0.345:0.345:0.345) (0.496:0.502:0.508))
+    (IOPATH B1 X (0.378:0.379:0.380) (0.286:0.287:0.289))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._198_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.251:0.252:0.253) (0.200:0.201:0.201))
+    (IOPATH A2 Y (0.269:0.270:0.270) (0.199:0.200:0.200))
+    (IOPATH B1 Y (0.164:0.172:0.180) (0.113:0.116:0.119))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or4_1")
+  (INSTANCE mprj._199_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.342:0.343:0.343) (1.324:1.326:1.327))
+    (IOPATH B X (0.278:0.278:0.278) (1.262:1.262:1.262))
+    (IOPATH C X (0.266:0.266:0.266) (1.190:1.191:1.191))
+    (IOPATH D X (0.229:0.233:0.238) (1.028:1.033:1.037))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._200_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.321:0.325:0.328) (0.660:0.672:0.684))
+    (IOPATH A1 X (0.266:0.267:0.268) (0.686:0.686:0.687))
+    (IOPATH S X (0.454:0.454:0.454) (0.796:0.796:0.796))
+    (IOPATH S X (0.337:0.337:0.337) (0.762:0.762:0.762))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_1")
+  (INSTANCE mprj._201_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.229:0.230:0.230) (0.249:0.249:0.249))
+    (IOPATH A Y (0.290:0.290:0.290) (0.163:0.163:0.163))
+    (IOPATH B Y (0.212:0.214:0.215) (0.239:0.239:0.239))
+    (IOPATH B Y (0.261:0.261:0.261) (0.135:0.136:0.137))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o211a_1")
+  (INSTANCE mprj._202_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.415:0.415:0.416) (0.483:0.484:0.484))
+    (IOPATH A2 X (0.305:0.328:0.351) (0.397:0.401:0.405))
+    (IOPATH B1 X (0.337:0.338:0.339) (0.313:0.314:0.315))
+    (IOPATH C1 X (0.355:0.355:0.355) (0.247:0.247:0.248))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_2")
+  (INSTANCE mprj._203_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.551:0.557:0.563) (0.279:0.289:0.299))
+    (IOPATH A2 Y (0.541:0.547:0.554) (0.264:0.265:0.266))
+    (IOPATH B1 Y (0.489:0.492:0.494) (0.142:0.143:0.144))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21boi_1")
+  (INSTANCE mprj._204_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.348:0.349:0.351) (0.273:0.274:0.274))
+    (IOPATH A2 Y (0.355:0.355:0.355) (0.207:0.207:0.208))
+    (IOPATH B1_N Y (0.396:0.398:0.399) (0.337:0.341:0.344))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o21ai_1")
+  (INSTANCE mprj._205_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.260:0.260:0.260) (0.216:0.216:0.216))
+    (IOPATH A2 Y (0.215:0.230:0.244) (0.185:0.188:0.191))
+    (IOPATH B1 Y (0.211:0.212:0.213) (0.218:0.219:0.220))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._206_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.281:0.281:0.281) (0.218:0.218:0.218))
+    (IOPATH A2 Y (0.282:0.297:0.311) (0.220:0.223:0.227))
+    (IOPATH B1 Y (0.235:0.242:0.249) (0.116:0.122:0.128))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._207_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.242:0.242:0.242) (0.649:0.649:0.649))
+    (IOPATH A1 X (0.270:0.271:0.271) (0.688:0.689:0.689))
+    (IOPATH S X (0.454:0.455:0.455) (0.796:0.796:0.796))
+    (IOPATH S X (0.337:0.337:0.337) (0.762:0.762:0.763))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__xnor2_1")
+  (INSTANCE mprj._208_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.234:0.236:0.237) (0.255:0.256:0.257))
+    (IOPATH A Y (0.294:0.295:0.295) (0.168:0.169:0.171))
+    (IOPATH B Y (0.212:0.213:0.214) (0.238:0.238:0.238))
+    (IOPATH B Y (0.259:0.259:0.259) (0.134:0.136:0.137))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._209_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.245:0.246:0.248) (0.196:0.197:0.197))
+    (IOPATH A2 Y (0.273:0.274:0.274) (0.202:0.202:0.202))
+    (IOPATH B1 Y (0.167:0.168:0.168) (0.074:0.076:0.078))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or4_1")
+  (INSTANCE mprj._210_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.347:0.347:0.348) (1.332:1.334:1.335))
+    (IOPATH B X (0.283:0.283:0.283) (1.270:1.270:1.270))
+    (IOPATH C X (0.278:0.278:0.278) (1.200:1.201:1.202))
+    (IOPATH D X (0.235:0.240:0.245) (1.033:1.039:1.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o211a_1")
+  (INSTANCE mprj._211_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.413:0.413:0.413) (0.453:0.453:0.453))
+    (IOPATH A2 X (0.305:0.327:0.350) (0.396:0.400:0.404))
+    (IOPATH B1 X (0.339:0.340:0.340) (0.315:0.316:0.317))
+    (IOPATH C1 X (0.354:0.355:0.355) (0.247:0.247:0.247))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nor2_2")
+  (INSTANCE mprj._212_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.486:0.497:0.509) (0.208:0.213:0.217))
+    (IOPATH B Y (0.451:0.454:0.456) (0.149:0.150:0.151))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand3_1")
+  (INSTANCE mprj._213_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.146:0.147:0.147) (0.179:0.179:0.179))
+    (IOPATH B Y (0.159:0.161:0.164) (0.175:0.177:0.178))
+    (IOPATH C Y (0.188:0.189:0.190) (0.203:0.203:0.203))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and2_1")
+  (INSTANCE mprj._214_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.263:0.264:0.265) (0.304:0.304:0.305))
+    (IOPATH B X (0.268:0.270:0.273) (0.355:0.357:0.359))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._215_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.266:0.267:0.268) (0.200:0.201:0.202))
+    (IOPATH A2 Y (0.271:0.271:0.271) (0.197:0.197:0.197))
+    (IOPATH B1 Y (0.190:0.190:0.191) (0.089:0.089:0.089))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._216_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.345:0.346:0.347) (0.382:0.384:0.385))
+    (IOPATH A2 X (0.351:0.351:0.351) (0.410:0.410:0.410))
+    (IOPATH A3 X (0.313:0.313:0.313) (0.389:0.389:0.390))
+    (IOPATH B1 X (0.241:0.241:0.241) (0.360:0.360:0.360))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a22oi_1")
+  (INSTANCE mprj._217_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.309:0.310:0.311) (0.225:0.225:0.226))
+    (IOPATH A2 Y (0.355:0.356:0.357) (0.249:0.250:0.251))
+    (IOPATH B1 Y (0.285:0.286:0.286) (0.209:0.209:0.209))
+    (IOPATH B2 Y (0.307:0.308:0.309) (0.201:0.202:0.203))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21o_1")
+  (INSTANCE mprj._218_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.214:0.214:0.214) (0.286:0.286:0.286))
+    (IOPATH A2 X (0.296:0.297:0.298) (0.380:0.381:0.383))
+    (IOPATH B1 X (0.215:0.216:0.216) (0.321:0.321:0.321))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o32a_1")
+  (INSTANCE mprj._219_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.407:0.407:0.408) (0.680:0.681:0.683))
+    (IOPATH A2 X (0.340:0.340:0.340) (0.619:0.621:0.622))
+    (IOPATH A3 X (0.312:0.315:0.318) (0.538:0.541:0.544))
+    (IOPATH B1 X (0.264:0.265:0.266) (0.319:0.319:0.319))
+    (IOPATH B2 X (0.318:0.319:0.320) (0.353:0.354:0.355))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o2bb2a_1")
+  (INSTANCE mprj._220_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1_N X (0.545:0.545:0.545) (0.555:0.555:0.555))
+    (IOPATH A2_N X (0.486:0.493:0.501) (0.482:0.483:0.484))
+    (IOPATH B1 X (0.317:0.319:0.321) (0.670:0.671:0.671))
+    (IOPATH B2 X (0.325:0.329:0.334) (0.648:0.658:0.668))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21bo_1")
+  (INSTANCE mprj._221_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.353:0.353:0.354) (0.397:0.399:0.400))
+    (IOPATH A2 X (0.306:0.306:0.306) (0.420:0.420:0.420))
+    (IOPATH B1_N X (0.421:0.423:0.426) (0.435:0.436:0.438))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._222_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.127:0.127:0.127) (0.169:0.169:0.169))
+    (IOPATH B Y (0.112:0.112:0.113) (0.120:0.121:0.122))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o21a_1")
+  (INSTANCE mprj._223_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.306:0.306:0.306) (0.361:0.361:0.361))
+    (IOPATH A2 X (0.216:0.216:0.217) (0.309:0.309:0.310))
+    (IOPATH B1 X (0.308:0.309:0.310) (0.262:0.263:0.264))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a22o_2")
+  (INSTANCE mprj._224_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.515:0.515:0.515) (0.591:0.591:0.591))
+    (IOPATH A2 X (0.489:0.489:0.490) (0.622:0.628:0.634))
+    (IOPATH B1 X (0.437:0.437:0.438) (0.522:0.527:0.531))
+    (IOPATH B2 X (0.444:0.444:0.445) (0.545:0.546:0.547))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__or2_1")
+  (INSTANCE mprj._225_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.330:0.331:0.331) (0.633:0.634:0.636))
+    (IOPATH B X (0.332:0.333:0.333) (0.597:0.598:0.599))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+  (INSTANCE mprj._226_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A Y (0.174:0.174:0.175) (0.208:0.208:0.208))
+    (IOPATH B Y (0.187:0.188:0.189) (0.178:0.180:0.181))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+  (INSTANCE mprj._227_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Y (0.241:0.241:0.241) (0.158:0.159:0.159))
+    (IOPATH A2 Y (0.249:0.252:0.254) (0.146:0.147:0.148))
+    (IOPATH B1 Y (0.212:0.212:0.212) (0.123:0.123:0.123))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._228_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.316:0.316:0.316) (0.341:0.341:0.341))
+    (IOPATH A2 X (0.318:0.318:0.318) (0.398:0.398:0.398))
+    (IOPATH A3 X (0.309:0.310:0.311) (0.399:0.402:0.405))
+    (IOPATH B1 X (0.218:0.218:0.218) (0.353:0.353:0.353))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__mux2_1")
+  (INSTANCE mprj._229_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A0 X (0.297:0.298:0.299) (0.668:0.669:0.670))
+    (IOPATH A1 X (0.260:0.261:0.261) (0.676:0.679:0.681))
+    (IOPATH S X (0.435:0.437:0.439) (0.778:0.778:0.778))
+    (IOPATH S X (0.340:0.340:0.341) (0.726:0.728:0.729))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__and3_1")
+  (INSTANCE mprj._230_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.357:0.357:0.357) (0.330:0.330:0.330))
+    (IOPATH B X (0.352:0.352:0.353) (0.412:0.413:0.414))
+    (IOPATH C X (0.305:0.306:0.307) (0.374:0.375:0.375))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__a31o_1")
+  (INSTANCE mprj._231_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.319:0.319:0.319) (0.344:0.344:0.344))
+    (IOPATH A2 X (0.319:0.320:0.321) (0.410:0.411:0.413))
+    (IOPATH A3 X (0.329:0.329:0.329) (0.420:0.420:0.420))
+    (IOPATH B1 X (0.253:0.254:0.254) (0.394:0.395:0.396))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__o22a_2")
+  (INSTANCE mprj._232_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 X (0.499:0.503:0.508) (0.578:0.583:0.587))
+    (IOPATH A2 X (0.437:0.439:0.441) (0.547:0.547:0.548))
+    (IOPATH B1 X (0.454:0.454:0.454) (0.540:0.541:0.543))
+    (IOPATH B2 X (0.415:0.416:0.418) (0.505:0.506:0.507))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_4")
+  (INSTANCE mprj.fanout23)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.446:0.446:0.447) (0.414:0.415:0.416))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.input1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.563:0.629:0.694) (0.540:0.610:0.680))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_4")
+  (INSTANCE mprj.input10)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.743:0.787:0.831) (0.756:0.812:0.869))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_2")
+  (INSTANCE mprj.input11)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.630:0.671:0.712) (0.622:0.663:0.704))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.input2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.530:0.592:0.653) (0.523:0.589:0.654))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.input3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.716:0.766:0.816) (0.723:0.776:0.830))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.input4)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (0.853:0.882:0.911) (0.967:1.004:1.041))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.input5)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.032:1.064:1.095) (1.044:1.076:1.107))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.input6)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.082:1.113:1.144) (1.097:1.129:1.160))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.input7)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.020:1.046:1.071) (1.179:1.211:1.243))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.input8)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.200:1.226:1.251) (1.403:1.435:1.468))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.input9)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.238:1.264:1.289) (1.466:1.498:1.530))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output12)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.274:1.275:1.275) (0.939:0.942:0.945))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output13)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.310:1.310:1.311) (0.959:0.960:0.961))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output14)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.382:1.382:1.382) (1.011:1.013:1.014))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output15)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.378:1.378:1.379) (0.958:0.959:0.959))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.output16)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (2.504:2.505:2.506) (1.216:1.216:1.217))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output17)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (1.264:1.265:1.265) (0.763:0.766:0.769))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.output18)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (2.184:2.187:2.190) (0.970:0.996:1.023))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.output19)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (2.375:2.376:2.376) (1.259:1.263:1.266))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.output20)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (3.604:3.605:3.605) (2.080:2.081:2.082))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__buf_2")
+  (INSTANCE mprj.output21)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (3.453:3.453:3.453) (2.005:2.006:2.007))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "sky130_fd_sc_hd__clkbuf_4")
+  (INSTANCE mprj.output22)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A X (2.034:2.037:2.039) (1.452:1.476:1.499))
+   )
+  )
+ )
+)

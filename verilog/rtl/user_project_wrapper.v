@@ -82,42 +82,37 @@ module user_project_wrapper #(
 /* User project is instantiated  here   */
 /*--------------------------------------*/
 
-user_proj_example mprj (
+wire const_zero;
+wire const_one;
+
+alu mprj (
 `ifdef USE_POWER_PINS
-	.vccd1(vccd1),	// User area 1 1.8V power
-	.vssd1(vssd1),	// User area 1 digital ground
+    .vccd1(vccd1),
+    .vssd1(vssd1),
 `endif
-
-    .wb_clk_i(wb_clk_i),
-    .wb_rst_i(wb_rst_i),
-
-    // MGMT SoC Wishbone Slave
-
-    .wbs_cyc_i(wbs_cyc_i),
-    .wbs_stb_i(wbs_stb_i),
-    .wbs_we_i(wbs_we_i),
-    .wbs_sel_i(wbs_sel_i),
-    .wbs_adr_i(wbs_adr_i),
-    .wbs_dat_i(wbs_dat_i),
-    .wbs_ack_o(wbs_ack_o),
-    .wbs_dat_o(wbs_dat_o),
-
-    // Logic Analyzer
-
-    .la_data_in(la_data_in),
-    .la_data_out(la_data_out),
-    .la_oenb (la_oenb),
-
-    // IO Pads
-
-    .io_in ({io_in[37:30],io_in[7:0]}),
-    .io_out({io_out[37:30],io_out[7:0]}),
-    .io_oeb({io_oeb[37:30],io_oeb[7:0]}),
-
-    // IRQ
-    .irq(user_irq)
+    .A(io_in[11:8]),
+    .B(io_in[15:12]),
+    .M(io_in[16]),
+    .S(io_in[18:17]),
+    .Y(io_out[26:19]),
+    .IO_BUS({const_one, const_zero, io_out[29:27]})
 );
 
-endmodule	// user_project_wrapper
+assign io_oeb[18:8]  = {11{const_one}};
+assign io_oeb[26:19] = {8{const_zero}};
+assign io_oeb[31:27] = {5{io_in[16]}};
+assign io_oeb[7:0]   = {8{const_one}};
+assign io_oeb[37:32] = {6{const_one}};
+
+assign io_out[18:0]  = {19{const_zero}};
+assign io_out[31:30] = {2{const_zero}};
+assign io_out[37:32] = {6{const_zero}};
+
+assign wbs_ack_o   = const_zero;
+assign wbs_dat_o   = {32{const_zero}};
+assign la_data_out = {128{const_zero}};
+assign user_irq    = {3{const_zero}};
+
+endmodule
 
 `default_nettype wire
