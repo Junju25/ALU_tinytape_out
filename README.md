@@ -8,3 +8,17 @@
 ## Please fill in your project documentation in this README.md file 
 
 Refer to [README](docs/source/index.md) for this sample project documentation.
+
+## OpenLane LVS Fix
+
+A patch is required for OpenLane 2023.07.19-1 to preserve
+shorted terminal names during SPICE extraction.
+
+After installing OpenLane, apply the patch from the
+project root:
+
+```bash
+patch -d dependencies/openlane_src -p1 < patches/openlane_lvs_fix.patch
+```
+
+The ALU and user_project_wrapper passed LVS with zero errors.
