@@ -1,0 +1,12 @@
+--- a/scripts/magic/extract_spice.tcl
++++ b/scripts/magic/extract_spice.tcl
+@@ -35,6 +35,7 @@
+ extract
+ 
+ ext2spice lvs
++ext2spice short resistor
+ ext2spice -o $::env(EXT_NETLIST) $::env(DESIGN_NAME).ext
+ feedback save $::env(signoff_reports)/$::env(_tmp_magic_extract_type).feedback.txt
+-# exec cp $::env(DESIGN_NAME).spice $::env(signoff_results)/$::env(DESIGN_NAME).spice
+\ No newline at end of file
++# exec cp $::env(DESIGN_NAME).spice $::env(signoff_results)/$::env(DESIGN_NAME).spice
