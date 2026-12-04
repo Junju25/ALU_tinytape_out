@@ -84,6 +84,7 @@ module user_project_wrapper #(
 
 wire const_zero;
 wire const_one;
+wire oeb_flags;
 
 alu mprj (
 `ifdef USE_POWER_PINS
@@ -95,12 +96,13 @@ alu mprj (
     .M(io_in[16]),
     .S(io_in[18:17]),
     .Y(io_out[26:19]),
-    .IO_BUS({const_one, const_zero, io_out[29:27]})
+    .IO_BUS({const_one, const_zero, io_out[29:27]}),
+    .OEB_FLAGS(oeb_flags)
 );
 
 assign io_oeb[18:8]  = {11{const_one}};
 assign io_oeb[26:19] = {8{const_zero}};
-assign io_oeb[31:27] = {5{io_in[16]}};
+assign io_oeb[31:27] = {5{oeb_flags}};
 assign io_oeb[7:0]   = {8{const_one}};
 assign io_oeb[37:32] = {6{const_one}};
 

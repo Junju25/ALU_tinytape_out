@@ -38,8 +38,10 @@ module user_project_wrapper (user_clock2,
  output [31:0] wbs_dat_o;
  input [3:0] wbs_sel_i;
 
+ wire oeb_flags;
 
  alu mprj (.M(io_in[16]),
+    .OEB_FLAGS(oeb_flags),
     .A({io_in[11],
     io_in[10],
     io_in[9],
@@ -81,12 +83,12 @@ module user_project_wrapper (user_clock2,
  assign io_oeb[23] = io_oeb[26];
  assign io_oeb[24] = io_oeb[26];
  assign io_oeb[25] = io_oeb[26];
- assign io_oeb[27] = io_in[16];
- assign io_oeb[28] = io_in[16];
- assign io_oeb[29] = io_in[16];
+ assign io_oeb[27] = oeb_flags;
+ assign io_oeb[28] = oeb_flags;
+ assign io_oeb[29] = oeb_flags;
  assign io_oeb[2] = io_oeb[37];
- assign io_oeb[30] = io_in[16];
- assign io_oeb[31] = io_in[16];
+ assign io_oeb[30] = oeb_flags;
+ assign io_oeb[31] = oeb_flags;
  assign io_oeb[32] = io_oeb[37];
  assign io_oeb[33] = io_oeb[37];
  assign io_oeb[34] = io_oeb[37];

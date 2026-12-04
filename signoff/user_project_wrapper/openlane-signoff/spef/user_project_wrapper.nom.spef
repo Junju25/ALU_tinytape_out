@@ -1,0 +1,3032 @@
+*SPEF "ieee 1481-1999"
+*DESIGN "user_project_wrapper"
+*DATE "11:11:11 Fri 11 11, 1111"
+*VENDOR "OpenRCX"
+*PROGRAM "Parallel Extraction"
+*VERSION "1.0"
+*DESIGN_FLOW "NAME_SCOPE LOCAL" "PIN_CAP NONE"
+*DIVIDER /
+*DELIMITER :
+*BUS_DELIMITER []
+*T_UNIT 1 NS
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+*L_UNIT 1 HENRY
+
+*NAME_MAP
+*1 analog_io[0]
+*2 analog_io[10]
+*3 analog_io[11]
+*4 analog_io[12]
+*5 analog_io[13]
+*6 analog_io[14]
+*7 analog_io[15]
+*8 analog_io[16]
+*9 analog_io[17]
+*10 analog_io[18]
+*11 analog_io[19]
+*12 analog_io[1]
+*13 analog_io[20]
+*14 analog_io[21]
+*15 analog_io[22]
+*16 analog_io[23]
+*17 analog_io[24]
+*18 analog_io[25]
+*19 analog_io[26]
+*20 analog_io[27]
+*21 analog_io[28]
+*22 analog_io[2]
+*23 analog_io[3]
+*24 analog_io[4]
+*25 analog_io[5]
+*26 analog_io[6]
+*27 analog_io[7]
+*28 analog_io[8]
+*29 analog_io[9]
+*30 io_in[0]
+*31 io_in[10]
+*32 io_in[11]
+*33 io_in[12]
+*34 io_in[13]
+*35 io_in[14]
+*36 io_in[15]
+*37 io_in[16]
+*38 io_in[17]
+*39 io_in[18]
+*40 io_in[19]
+*41 io_in[1]
+*42 io_in[20]
+*43 io_in[21]
+*44 io_in[22]
+*45 io_in[23]
+*46 io_in[24]
+*47 io_in[25]
+*48 io_in[26]
+*49 io_in[27]
+*50 io_in[28]
+*51 io_in[29]
+*52 io_in[2]
+*53 io_in[30]
+*54 io_in[31]
+*55 io_in[32]
+*56 io_in[33]
+*57 io_in[34]
+*58 io_in[35]
+*59 io_in[36]
+*60 io_in[37]
+*61 io_in[3]
+*62 io_in[4]
+*63 io_in[5]
+*64 io_in[6]
+*65 io_in[7]
+*66 io_in[8]
+*67 io_in[9]
+*68 io_oeb[37]
+*69 io_oeb[26]
+*70 oeb_flags
+*71 io_out[19]
+*72 io_out[20]
+*73 io_out[21]
+*74 io_out[22]
+*75 io_out[23]
+*76 io_out[24]
+*77 io_out[25]
+*78 io_out[26]
+*79 io_out[27]
+*80 io_out[28]
+*81 io_out[29]
+*82 la_data_in[0]
+*83 la_data_in[100]
+*84 la_data_in[101]
+*85 la_data_in[102]
+*86 la_data_in[103]
+*87 la_data_in[104]
+*88 la_data_in[105]
+*89 la_data_in[106]
+*90 la_data_in[107]
+*91 la_data_in[108]
+*92 la_data_in[109]
+*93 la_data_in[10]
+*94 la_data_in[110]
+*95 la_data_in[111]
+*96 la_data_in[112]
+*97 la_data_in[113]
+*98 la_data_in[114]
+*99 la_data_in[115]
+*100 la_data_in[116]
+*101 la_data_in[117]
+*102 la_data_in[118]
+*103 la_data_in[119]
+*104 la_data_in[11]
+*105 la_data_in[120]
+*106 la_data_in[121]
+*107 la_data_in[122]
+*108 la_data_in[123]
+*109 la_data_in[124]
+*110 la_data_in[125]
+*111 la_data_in[126]
+*112 la_data_in[127]
+*113 la_data_in[12]
+*114 la_data_in[13]
+*115 la_data_in[14]
+*116 la_data_in[15]
+*117 la_data_in[16]
+*118 la_data_in[17]
+*119 la_data_in[18]
+*120 la_data_in[19]
+*121 la_data_in[1]
+*122 la_data_in[20]
+*123 la_data_in[21]
+*124 la_data_in[22]
+*125 la_data_in[23]
+*126 la_data_in[24]
+*127 la_data_in[25]
+*128 la_data_in[26]
+*129 la_data_in[27]
+*130 la_data_in[28]
+*131 la_data_in[29]
+*132 la_data_in[2]
+*133 la_data_in[30]
+*134 la_data_in[31]
+*135 la_data_in[32]
+*136 la_data_in[33]
+*137 la_data_in[34]
+*138 la_data_in[35]
+*139 la_data_in[36]
+*140 la_data_in[37]
+*141 la_data_in[38]
+*142 la_data_in[39]
+*143 la_data_in[3]
+*144 la_data_in[40]
+*145 la_data_in[41]
+*146 la_data_in[42]
+*147 la_data_in[43]
+*148 la_data_in[44]
+*149 la_data_in[45]
+*150 la_data_in[46]
+*151 la_data_in[47]
+*152 la_data_in[48]
+*153 la_data_in[49]
+*154 la_data_in[4]
+*155 la_data_in[50]
+*156 la_data_in[51]
+*157 la_data_in[52]
+*158 la_data_in[53]
+*159 la_data_in[54]
+*160 la_data_in[55]
+*161 la_data_in[56]
+*162 la_data_in[57]
+*163 la_data_in[58]
+*164 la_data_in[59]
+*165 la_data_in[5]
+*166 la_data_in[60]
+*167 la_data_in[61]
+*168 la_data_in[62]
+*169 la_data_in[63]
+*170 la_data_in[64]
+*171 la_data_in[65]
+*172 la_data_in[66]
+*173 la_data_in[67]
+*174 la_data_in[68]
+*175 la_data_in[69]
+*176 la_data_in[6]
+*177 la_data_in[70]
+*178 la_data_in[71]
+*179 la_data_in[72]
+*180 la_data_in[73]
+*181 la_data_in[74]
+*182 la_data_in[75]
+*183 la_data_in[76]
+*184 la_data_in[77]
+*185 la_data_in[78]
+*186 la_data_in[79]
+*187 la_data_in[7]
+*188 la_data_in[80]
+*189 la_data_in[81]
+*190 la_data_in[82]
+*191 la_data_in[83]
+*192 la_data_in[84]
+*193 la_data_in[85]
+*194 la_data_in[86]
+*195 la_data_in[87]
+*196 la_data_in[88]
+*197 la_data_in[89]
+*198 la_data_in[8]
+*199 la_data_in[90]
+*200 la_data_in[91]
+*201 la_data_in[92]
+*202 la_data_in[93]
+*203 la_data_in[94]
+*204 la_data_in[95]
+*205 la_data_in[96]
+*206 la_data_in[97]
+*207 la_data_in[98]
+*208 la_data_in[99]
+*209 la_data_in[9]
+*210 la_oenb[0]
+*211 la_oenb[100]
+*212 la_oenb[101]
+*213 la_oenb[102]
+*214 la_oenb[103]
+*215 la_oenb[104]
+*216 la_oenb[105]
+*217 la_oenb[106]
+*218 la_oenb[107]
+*219 la_oenb[108]
+*220 la_oenb[109]
+*221 la_oenb[10]
+*222 la_oenb[110]
+*223 la_oenb[111]
+*224 la_oenb[112]
+*225 la_oenb[113]
+*226 la_oenb[114]
+*227 la_oenb[115]
+*228 la_oenb[116]
+*229 la_oenb[117]
+*230 la_oenb[118]
+*231 la_oenb[119]
+*232 la_oenb[11]
+*233 la_oenb[120]
+*234 la_oenb[121]
+*235 la_oenb[122]
+*236 la_oenb[123]
+*237 la_oenb[124]
+*238 la_oenb[125]
+*239 la_oenb[126]
+*240 la_oenb[127]
+*241 la_oenb[12]
+*242 la_oenb[13]
+*243 la_oenb[14]
+*244 la_oenb[15]
+*245 la_oenb[16]
+*246 la_oenb[17]
+*247 la_oenb[18]
+*248 la_oenb[19]
+*249 la_oenb[1]
+*250 la_oenb[20]
+*251 la_oenb[21]
+*252 la_oenb[22]
+*253 la_oenb[23]
+*254 la_oenb[24]
+*255 la_oenb[25]
+*256 la_oenb[26]
+*257 la_oenb[27]
+*258 la_oenb[28]
+*259 la_oenb[29]
+*260 la_oenb[2]
+*261 la_oenb[30]
+*262 la_oenb[31]
+*263 la_oenb[32]
+*264 la_oenb[33]
+*265 la_oenb[34]
+*266 la_oenb[35]
+*267 la_oenb[36]
+*268 la_oenb[37]
+*269 la_oenb[38]
+*270 la_oenb[39]
+*271 la_oenb[3]
+*272 la_oenb[40]
+*273 la_oenb[41]
+*274 la_oenb[42]
+*275 la_oenb[43]
+*276 la_oenb[44]
+*277 la_oenb[45]
+*278 la_oenb[46]
+*279 la_oenb[47]
+*280 la_oenb[48]
+*281 la_oenb[49]
+*282 la_oenb[4]
+*283 la_oenb[50]
+*284 la_oenb[51]
+*285 la_oenb[52]
+*286 la_oenb[53]
+*287 la_oenb[54]
+*288 la_oenb[55]
+*289 la_oenb[56]
+*290 la_oenb[57]
+*291 la_oenb[58]
+*292 la_oenb[59]
+*293 la_oenb[5]
+*294 la_oenb[60]
+*295 la_oenb[61]
+*296 la_oenb[62]
+*297 la_oenb[63]
+*298 la_oenb[64]
+*299 la_oenb[65]
+*300 la_oenb[66]
+*301 la_oenb[67]
+*302 la_oenb[68]
+*303 la_oenb[69]
+*304 la_oenb[6]
+*305 la_oenb[70]
+*306 la_oenb[71]
+*307 la_oenb[72]
+*308 la_oenb[73]
+*309 la_oenb[74]
+*310 la_oenb[75]
+*311 la_oenb[76]
+*312 la_oenb[77]
+*313 la_oenb[78]
+*314 la_oenb[79]
+*315 la_oenb[7]
+*316 la_oenb[80]
+*317 la_oenb[81]
+*318 la_oenb[82]
+*319 la_oenb[83]
+*320 la_oenb[84]
+*321 la_oenb[85]
+*322 la_oenb[86]
+*323 la_oenb[87]
+*324 la_oenb[88]
+*325 la_oenb[89]
+*326 la_oenb[8]
+*327 la_oenb[90]
+*328 la_oenb[91]
+*329 la_oenb[92]
+*330 la_oenb[93]
+*331 la_oenb[94]
+*332 la_oenb[95]
+*333 la_oenb[96]
+*334 la_oenb[97]
+*335 la_oenb[98]
+*336 la_oenb[99]
+*337 la_oenb[9]
+*338 user_clock2
+*347 wb_clk_i
+*348 wb_rst_i
+*349 wbs_adr_i[0]
+*350 wbs_adr_i[10]
+*351 wbs_adr_i[11]
+*352 wbs_adr_i[12]
+*353 wbs_adr_i[13]
+*354 wbs_adr_i[14]
+*355 wbs_adr_i[15]
+*356 wbs_adr_i[16]
+*357 wbs_adr_i[17]
+*358 wbs_adr_i[18]
+*359 wbs_adr_i[19]
+*360 wbs_adr_i[1]
+*361 wbs_adr_i[20]
+*362 wbs_adr_i[21]
+*363 wbs_adr_i[22]
+*364 wbs_adr_i[23]
+*365 wbs_adr_i[24]
+*366 wbs_adr_i[25]
+*367 wbs_adr_i[26]
+*368 wbs_adr_i[27]
+*369 wbs_adr_i[28]
+*370 wbs_adr_i[29]
+*371 wbs_adr_i[2]
+*372 wbs_adr_i[30]
+*373 wbs_adr_i[31]
+*374 wbs_adr_i[3]
+*375 wbs_adr_i[4]
+*376 wbs_adr_i[5]
+*377 wbs_adr_i[6]
+*378 wbs_adr_i[7]
+*379 wbs_adr_i[8]
+*380 wbs_adr_i[9]
+*381 wbs_cyc_i
+*382 wbs_dat_i[0]
+*383 wbs_dat_i[10]
+*384 wbs_dat_i[11]
+*385 wbs_dat_i[12]
+*386 wbs_dat_i[13]
+*387 wbs_dat_i[14]
+*388 wbs_dat_i[15]
+*389 wbs_dat_i[16]
+*390 wbs_dat_i[17]
+*391 wbs_dat_i[18]
+*392 wbs_dat_i[19]
+*393 wbs_dat_i[1]
+*394 wbs_dat_i[20]
+*395 wbs_dat_i[21]
+*396 wbs_dat_i[22]
+*397 wbs_dat_i[23]
+*398 wbs_dat_i[24]
+*399 wbs_dat_i[25]
+*400 wbs_dat_i[26]
+*401 wbs_dat_i[27]
+*402 wbs_dat_i[28]
+*403 wbs_dat_i[29]
+*404 wbs_dat_i[2]
+*405 wbs_dat_i[30]
+*406 wbs_dat_i[31]
+*407 wbs_dat_i[3]
+*408 wbs_dat_i[4]
+*409 wbs_dat_i[5]
+*410 wbs_dat_i[6]
+*411 wbs_dat_i[7]
+*412 wbs_dat_i[8]
+*413 wbs_dat_i[9]
+*414 wbs_sel_i[0]
+*415 wbs_sel_i[1]
+*416 wbs_sel_i[2]
+*417 wbs_sel_i[3]
+*418 wbs_stb_i
+*419 wbs_we_i
+*420 mprj
+
+*PORTS
+analog_io[0] I
+analog_io[10] I
+analog_io[11] I
+analog_io[12] I
+analog_io[13] I
+analog_io[14] I
+analog_io[15] I
+analog_io[16] I
+analog_io[17] I
+analog_io[18] I
+analog_io[19] I
+analog_io[1] I
+analog_io[20] I
+analog_io[21] I
+analog_io[22] I
+analog_io[23] I
+analog_io[24] I
+analog_io[25] I
+analog_io[26] I
+analog_io[27] I
+analog_io[28] I
+analog_io[2] I
+analog_io[3] I
+analog_io[4] I
+analog_io[5] I
+analog_io[6] I
+analog_io[7] I
+analog_io[8] I
+analog_io[9] I
+io_in[0] I
+io_in[10] I
+io_in[11] I
+io_in[12] I
+io_in[13] I
+io_in[14] I
+io_in[15] I
+io_in[16] I
+io_in[17] I
+io_in[18] I
+io_in[19] I
+io_in[1] I
+io_in[20] I
+io_in[21] I
+io_in[22] I
+io_in[23] I
+io_in[24] I
+io_in[25] I
+io_in[26] I
+io_in[27] I
+io_in[28] I
+io_in[29] I
+io_in[2] I
+io_in[30] I
+io_in[31] I
+io_in[32] I
+io_in[33] I
+io_in[34] I
+io_in[35] I
+io_in[36] I
+io_in[37] I
+io_in[3] I
+io_in[4] I
+io_in[5] I
+io_in[6] I
+io_in[7] I
+io_in[8] I
+io_in[9] I
+io_oeb[0] O
+io_oeb[10] O
+io_oeb[11] O
+io_oeb[12] O
+io_oeb[13] O
+io_oeb[14] O
+io_oeb[15] O
+io_oeb[16] O
+io_oeb[17] O
+io_oeb[18] O
+io_oeb[19] O
+io_oeb[1] O
+io_oeb[20] O
+io_oeb[21] O
+io_oeb[22] O
+io_oeb[23] O
+io_oeb[24] O
+io_oeb[25] O
+io_oeb[26] O
+io_oeb[27] O
+io_oeb[28] O
+io_oeb[29] O
+io_oeb[2] O
+io_oeb[30] O
+io_oeb[31] O
+io_oeb[32] O
+io_oeb[33] O
+io_oeb[34] O
+io_oeb[35] O
+io_oeb[36] O
+io_oeb[37] O
+io_oeb[3] O
+io_oeb[4] O
+io_oeb[5] O
+io_oeb[6] O
+io_oeb[7] O
+io_oeb[8] O
+io_oeb[9] O
+io_out[0] O
+io_out[10] O
+io_out[11] O
+io_out[12] O
+io_out[13] O
+io_out[14] O
+io_out[15] O
+io_out[16] O
+io_out[17] O
+io_out[18] O
+io_out[19] O
+io_out[1] O
+io_out[20] O
+io_out[21] O
+io_out[22] O
+io_out[23] O
+io_out[24] O
+io_out[25] O
+io_out[26] O
+io_out[27] O
+io_out[28] O
+io_out[29] O
+io_out[2] O
+io_out[30] O
+io_out[31] O
+io_out[32] O
+io_out[33] O
+io_out[34] O
+io_out[35] O
+io_out[36] O
+io_out[37] O
+io_out[3] O
+io_out[4] O
+io_out[5] O
+io_out[6] O
+io_out[7] O
+io_out[8] O
+io_out[9] O
+la_data_in[0] I
+la_data_in[100] I
+la_data_in[101] I
+la_data_in[102] I
+la_data_in[103] I
+la_data_in[104] I
+la_data_in[105] I
+la_data_in[106] I
+la_data_in[107] I
+la_data_in[108] I
+la_data_in[109] I
+la_data_in[10] I
+la_data_in[110] I
+la_data_in[111] I
+la_data_in[112] I
+la_data_in[113] I
+la_data_in[114] I
+la_data_in[115] I
+la_data_in[116] I
+la_data_in[117] I
+la_data_in[118] I
+la_data_in[119] I
+la_data_in[11] I
+la_data_in[120] I
+la_data_in[121] I
+la_data_in[122] I
+la_data_in[123] I
+la_data_in[124] I
+la_data_in[125] I
+la_data_in[126] I
+la_data_in[127] I
+la_data_in[12] I
+la_data_in[13] I
+la_data_in[14] I
+la_data_in[15] I
+la_data_in[16] I
+la_data_in[17] I
+la_data_in[18] I
+la_data_in[19] I
+la_data_in[1] I
+la_data_in[20] I
+la_data_in[21] I
+la_data_in[22] I
+la_data_in[23] I
+la_data_in[24] I
+la_data_in[25] I
+la_data_in[26] I
+la_data_in[27] I
+la_data_in[28] I
+la_data_in[29] I
+la_data_in[2] I
+la_data_in[30] I
+la_data_in[31] I
+la_data_in[32] I
+la_data_in[33] I
+la_data_in[34] I
+la_data_in[35] I
+la_data_in[36] I
+la_data_in[37] I
+la_data_in[38] I
+la_data_in[39] I
+la_data_in[3] I
+la_data_in[40] I
+la_data_in[41] I
+la_data_in[42] I
+la_data_in[43] I
+la_data_in[44] I
+la_data_in[45] I
+la_data_in[46] I
+la_data_in[47] I
+la_data_in[48] I
+la_data_in[49] I
+la_data_in[4] I
+la_data_in[50] I
+la_data_in[51] I
+la_data_in[52] I
+la_data_in[53] I
+la_data_in[54] I
+la_data_in[55] I
+la_data_in[56] I
+la_data_in[57] I
+la_data_in[58] I
+la_data_in[59] I
+la_data_in[5] I
+la_data_in[60] I
+la_data_in[61] I
+la_data_in[62] I
+la_data_in[63] I
+la_data_in[64] I
+la_data_in[65] I
+la_data_in[66] I
+la_data_in[67] I
+la_data_in[68] I
+la_data_in[69] I
+la_data_in[6] I
+la_data_in[70] I
+la_data_in[71] I
+la_data_in[72] I
+la_data_in[73] I
+la_data_in[74] I
+la_data_in[75] I
+la_data_in[76] I
+la_data_in[77] I
+la_data_in[78] I
+la_data_in[79] I
+la_data_in[7] I
+la_data_in[80] I
+la_data_in[81] I
+la_data_in[82] I
+la_data_in[83] I
+la_data_in[84] I
+la_data_in[85] I
+la_data_in[86] I
+la_data_in[87] I
+la_data_in[88] I
+la_data_in[89] I
+la_data_in[8] I
+la_data_in[90] I
+la_data_in[91] I
+la_data_in[92] I
+la_data_in[93] I
+la_data_in[94] I
+la_data_in[95] I
+la_data_in[96] I
+la_data_in[97] I
+la_data_in[98] I
+la_data_in[99] I
+la_data_in[9] I
+la_data_out[0] O
+la_data_out[100] O
+la_data_out[101] O
+la_data_out[102] O
+la_data_out[103] O
+la_data_out[104] O
+la_data_out[105] O
+la_data_out[106] O
+la_data_out[107] O
+la_data_out[108] O
+la_data_out[109] O
+la_data_out[10] O
+la_data_out[110] O
+la_data_out[111] O
+la_data_out[112] O
+la_data_out[113] O
+la_data_out[114] O
+la_data_out[115] O
+la_data_out[116] O
+la_data_out[117] O
+la_data_out[118] O
+la_data_out[119] O
+la_data_out[11] O
+la_data_out[120] O
+la_data_out[121] O
+la_data_out[122] O
+la_data_out[123] O
+la_data_out[124] O
+la_data_out[125] O
+la_data_out[126] O
+la_data_out[127] O
+la_data_out[12] O
+la_data_out[13] O
+la_data_out[14] O
+la_data_out[15] O
+la_data_out[16] O
+la_data_out[17] O
+la_data_out[18] O
+la_data_out[19] O
+la_data_out[1] O
+la_data_out[20] O
+la_data_out[21] O
+la_data_out[22] O
+la_data_out[23] O
+la_data_out[24] O
+la_data_out[25] O
+la_data_out[26] O
+la_data_out[27] O
+la_data_out[28] O
+la_data_out[29] O
+la_data_out[2] O
+la_data_out[30] O
+la_data_out[31] O
+la_data_out[32] O
+la_data_out[33] O
+la_data_out[34] O
+la_data_out[35] O
+la_data_out[36] O
+la_data_out[37] O
+la_data_out[38] O
+la_data_out[39] O
+la_data_out[3] O
+la_data_out[40] O
+la_data_out[41] O
+la_data_out[42] O
+la_data_out[43] O
+la_data_out[44] O
+la_data_out[45] O
+la_data_out[46] O
+la_data_out[47] O
+la_data_out[48] O
+la_data_out[49] O
+la_data_out[4] O
+la_data_out[50] O
+la_data_out[51] O
+la_data_out[52] O
+la_data_out[53] O
+la_data_out[54] O
+la_data_out[55] O
+la_data_out[56] O
+la_data_out[57] O
+la_data_out[58] O
+la_data_out[59] O
+la_data_out[5] O
+la_data_out[60] O
+la_data_out[61] O
+la_data_out[62] O
+la_data_out[63] O
+la_data_out[64] O
+la_data_out[65] O
+la_data_out[66] O
+la_data_out[67] O
+la_data_out[68] O
+la_data_out[69] O
+la_data_out[6] O
+la_data_out[70] O
+la_data_out[71] O
+la_data_out[72] O
+la_data_out[73] O
+la_data_out[74] O
+la_data_out[75] O
+la_data_out[76] O
+la_data_out[77] O
+la_data_out[78] O
+la_data_out[79] O
+la_data_out[7] O
+la_data_out[80] O
+la_data_out[81] O
+la_data_out[82] O
+la_data_out[83] O
+la_data_out[84] O
+la_data_out[85] O
+la_data_out[86] O
+la_data_out[87] O
+la_data_out[88] O
+la_data_out[89] O
+la_data_out[8] O
+la_data_out[90] O
+la_data_out[91] O
+la_data_out[92] O
+la_data_out[93] O
+la_data_out[94] O
+la_data_out[95] O
+la_data_out[96] O
+la_data_out[97] O
+la_data_out[98] O
+la_data_out[99] O
+la_data_out[9] O
+la_oenb[0] I
+la_oenb[100] I
+la_oenb[101] I
+la_oenb[102] I
+la_oenb[103] I
+la_oenb[104] I
+la_oenb[105] I
+la_oenb[106] I
+la_oenb[107] I
+la_oenb[108] I
+la_oenb[109] I
+la_oenb[10] I
+la_oenb[110] I
+la_oenb[111] I
+la_oenb[112] I
+la_oenb[113] I
+la_oenb[114] I
+la_oenb[115] I
+la_oenb[116] I
+la_oenb[117] I
+la_oenb[118] I
+la_oenb[119] I
+la_oenb[11] I
+la_oenb[120] I
+la_oenb[121] I
+la_oenb[122] I
+la_oenb[123] I
+la_oenb[124] I
+la_oenb[125] I
+la_oenb[126] I
+la_oenb[127] I
+la_oenb[12] I
+la_oenb[13] I
+la_oenb[14] I
+la_oenb[15] I
+la_oenb[16] I
+la_oenb[17] I
+la_oenb[18] I
+la_oenb[19] I
+la_oenb[1] I
+la_oenb[20] I
+la_oenb[21] I
+la_oenb[22] I
+la_oenb[23] I
+la_oenb[24] I
+la_oenb[25] I
+la_oenb[26] I
+la_oenb[27] I
+la_oenb[28] I
+la_oenb[29] I
+la_oenb[2] I
+la_oenb[30] I
+la_oenb[31] I
+la_oenb[32] I
+la_oenb[33] I
+la_oenb[34] I
+la_oenb[35] I
+la_oenb[36] I
+la_oenb[37] I
+la_oenb[38] I
+la_oenb[39] I
+la_oenb[3] I
+la_oenb[40] I
+la_oenb[41] I
+la_oenb[42] I
+la_oenb[43] I
+la_oenb[44] I
+la_oenb[45] I
+la_oenb[46] I
+la_oenb[47] I
+la_oenb[48] I
+la_oenb[49] I
+la_oenb[4] I
+la_oenb[50] I
+la_oenb[51] I
+la_oenb[52] I
+la_oenb[53] I
+la_oenb[54] I
+la_oenb[55] I
+la_oenb[56] I
+la_oenb[57] I
+la_oenb[58] I
+la_oenb[59] I
+la_oenb[5] I
+la_oenb[60] I
+la_oenb[61] I
+la_oenb[62] I
+la_oenb[63] I
+la_oenb[64] I
+la_oenb[65] I
+la_oenb[66] I
+la_oenb[67] I
+la_oenb[68] I
+la_oenb[69] I
+la_oenb[6] I
+la_oenb[70] I
+la_oenb[71] I
+la_oenb[72] I
+la_oenb[73] I
+la_oenb[74] I
+la_oenb[75] I
+la_oenb[76] I
+la_oenb[77] I
+la_oenb[78] I
+la_oenb[79] I
+la_oenb[7] I
+la_oenb[80] I
+la_oenb[81] I
+la_oenb[82] I
+la_oenb[83] I
+la_oenb[84] I
+la_oenb[85] I
+la_oenb[86] I
+la_oenb[87] I
+la_oenb[88] I
+la_oenb[89] I
+la_oenb[8] I
+la_oenb[90] I
+la_oenb[91] I
+la_oenb[92] I
+la_oenb[93] I
+la_oenb[94] I
+la_oenb[95] I
+la_oenb[96] I
+la_oenb[97] I
+la_oenb[98] I
+la_oenb[99] I
+la_oenb[9] I
+user_clock2 I
+user_irq[0] O
+user_irq[1] O
+user_irq[2] O
+wb_clk_i I
+wb_rst_i I
+wbs_ack_o O
+wbs_adr_i[0] I
+wbs_adr_i[10] I
+wbs_adr_i[11] I
+wbs_adr_i[12] I
+wbs_adr_i[13] I
+wbs_adr_i[14] I
+wbs_adr_i[15] I
+wbs_adr_i[16] I
+wbs_adr_i[17] I
+wbs_adr_i[18] I
+wbs_adr_i[19] I
+wbs_adr_i[1] I
+wbs_adr_i[20] I
+wbs_adr_i[21] I
+wbs_adr_i[22] I
+wbs_adr_i[23] I
+wbs_adr_i[24] I
+wbs_adr_i[25] I
+wbs_adr_i[26] I
+wbs_adr_i[27] I
+wbs_adr_i[28] I
+wbs_adr_i[29] I
+wbs_adr_i[2] I
+wbs_adr_i[30] I
+wbs_adr_i[31] I
+wbs_adr_i[3] I
+wbs_adr_i[4] I
+wbs_adr_i[5] I
+wbs_adr_i[6] I
+wbs_adr_i[7] I
+wbs_adr_i[8] I
+wbs_adr_i[9] I
+wbs_cyc_i I
+wbs_dat_i[0] I
+wbs_dat_i[10] I
+wbs_dat_i[11] I
+wbs_dat_i[12] I
+wbs_dat_i[13] I
+wbs_dat_i[14] I
+wbs_dat_i[15] I
+wbs_dat_i[16] I
+wbs_dat_i[17] I
+wbs_dat_i[18] I
+wbs_dat_i[19] I
+wbs_dat_i[1] I
+wbs_dat_i[20] I
+wbs_dat_i[21] I
+wbs_dat_i[22] I
+wbs_dat_i[23] I
+wbs_dat_i[24] I
+wbs_dat_i[25] I
+wbs_dat_i[26] I
+wbs_dat_i[27] I
+wbs_dat_i[28] I
+wbs_dat_i[29] I
+wbs_dat_i[2] I
+wbs_dat_i[30] I
+wbs_dat_i[31] I
+wbs_dat_i[3] I
+wbs_dat_i[4] I
+wbs_dat_i[5] I
+wbs_dat_i[6] I
+wbs_dat_i[7] I
+wbs_dat_i[8] I
+wbs_dat_i[9] I
+wbs_dat_o[0] O
+wbs_dat_o[10] O
+wbs_dat_o[11] O
+wbs_dat_o[12] O
+wbs_dat_o[13] O
+wbs_dat_o[14] O
+wbs_dat_o[15] O
+wbs_dat_o[16] O
+wbs_dat_o[17] O
+wbs_dat_o[18] O
+wbs_dat_o[19] O
+wbs_dat_o[1] O
+wbs_dat_o[20] O
+wbs_dat_o[21] O
+wbs_dat_o[22] O
+wbs_dat_o[23] O
+wbs_dat_o[24] O
+wbs_dat_o[25] O
+wbs_dat_o[26] O
+wbs_dat_o[27] O
+wbs_dat_o[28] O
+wbs_dat_o[29] O
+wbs_dat_o[2] O
+wbs_dat_o[30] O
+wbs_dat_o[31] O
+wbs_dat_o[3] O
+wbs_dat_o[4] O
+wbs_dat_o[5] O
+wbs_dat_o[6] O
+wbs_dat_o[7] O
+wbs_dat_o[8] O
+wbs_dat_o[9] O
+wbs_sel_i[0] I
+wbs_sel_i[1] I
+wbs_sel_i[2] I
+wbs_sel_i[3] I
+wbs_stb_i I
+wbs_we_i I
+
+*D_NET *31 0.564331
+*CONN
+*P io_in[10] I
+*I *420:A[2] I *D alu
+*CAP
+1 io_in[10] 0.150103
+2 *420:A[2] 0.000546629
+3 *31:9 0.0602779
+4 *31:7 0.0597313
+5 *31:5 0.150103
+6 *31:9 *32:9 0.14357
+*RES
+1 io_in[10] *31:5 427.271 
+2 *31:5 *31:7 3.41 
+3 *31:7 *31:9 1810.62 
+4 *31:9 *420:A[2] 5.055 
+*END
+
+*D_NET *32 0.676997
+*CONN
+*P io_in[11] I
+*I *420:A[3] I *D alu
+*CAP
+1 io_in[11] 0.150058
+2 *420:A[3] 0.000548456
+3 *32:9 0.036221
+4 *32:7 0.0356726
+5 *32:5 0.150058
+6 *32:9 *33:9 0.160868
+7 *31:9 *32:9 0.14357
+*RES
+1 io_in[11] *32:5 427.199 
+2 *32:5 *32:7 3.41 
+3 *32:7 *32:9 2026.16 
+4 *32:9 *420:A[3] 4.98293 
+*END
+
+*D_NET *33 0.699468
+*CONN
+*P io_in[12] I
+*I *420:B[0] I *D alu
+*CAP
+1 io_in[12] 0.140801
+2 *420:B[0] 0.000470132
+3 *33:9 0.039441
+4 *33:7 0.0389709
+5 *33:5 0.140801
+6 *33:9 *34:9 0.178117
+7 *32:9 *33:9 0.160868
+*RES
+1 io_in[12] *33:5 427.127 
+2 *33:5 *33:7 3.41 
+3 *33:7 *33:9 2241.09 
+4 *33:9 *420:B[0] 4.91087 
+*END
+
+*D_NET *34 0.740476
+*CONN
+*P io_in[13] I
+*I *420:B[1] I *D alu
+*CAP
+1 io_in[13] 0.140731
+2 *420:B[1] 0.000435978
+3 *34:9 0.0427423
+4 *34:7 0.0423063
+5 *34:5 0.140731
+6 *34:9 *35:9 0.195412
+7 *33:9 *34:9 0.178117
+*RES
+1 io_in[13] *34:5 427.055 
+2 *34:5 *34:7 3.41 
+3 *34:7 *34:9 2456.62 
+4 *34:9 *420:B[1] 4.8388 
+*END
+
+*D_NET *35 0.777439
+*CONN
+*P io_in[14] I
+*I *420:B[2] I *D alu
+*CAP
+1 io_in[14] 0.13822
+2 *420:B[2] 0.000404059
+3 *35:9 0.0418243
+4 *35:7 0.0414202
+5 *35:5 0.13822
+6 *35:5 io_out[24] 0.0056451
+7 *35:9 *36:21 0.216293
+8 *34:9 *35:9 0.195412
+*RES
+1 io_in[14] *35:5 426.982 
+2 *35:5 *35:7 3.41 
+3 *35:7 *35:9 2672.16 
+4 *35:9 *420:B[2] 4.76673 
+*END
+
+*D_NET *36 0.817016
+*CONN
+*P io_in[15] I
+*I *420:B[3] I *D alu
+*CAP
+1 io_in[15] 0.000579444
+2 *420:B[3] 0.000382596
+3 *36:21 0.0874242
+4 *36:19 0.0957207
+5 *36:15 0.00892645
+6 *36:9 0.0740731
+7 *36:7 0.0744052
+8 *36:9 *37:9 0.193248
+9 *36:9 *68:275 0.00330788
+10 *36:9 *68:291 0.00670025
+11 *36:9 *69:209 0.00498377
+12 *36:9 *69:219 0.00663462
+13 *36:9 *69:229 0.00662681
+14 *36:9 *69:239 0.0019604
+15 *36:9 *69:243 0.000105136
+16 *36:9 *69:253 0.00712368
+17 *36:9 *73:13 0.00733537
+18 *36:15 *37:19 0
+19 *36:15 *73:9 0.000198689
+20 *36:19 io_out[23] 0.000481862
+21 *36:19 *37:19 0.0205045
+22 *36:19 *69:189 0
+23 *35:9 *36:21 0.216293
+*RES
+1 io_in[15] *36:7 16.25 
+2 *36:7 *36:9 2108.32 
+3 *36:9 *36:15 13.3475 
+4 *36:15 *36:19 41.7244 
+5 *36:19 *36:21 2780.23 
+6 *36:21 *420:B[3] 4.69467 
+*END
+
+*D_NET *37 0.699224
+*CONN
+*P io_in[16] I
+*I *420:M I *D alu
+*CAP
+1 io_in[16] 0.000608419
+2 *420:M 0.134374
+3 *37:19 0.139637
+4 *37:9 0.0637522
+5 *37:7 0.0590974
+6 *37:9 *68:291 0.0124087
+7 *37:9 *69:209 0.0107482
+8 *37:9 *69:219 0.0143085
+9 *37:9 *69:229 0.0142916
+10 *37:9 *69:239 0.00422124
+11 *37:9 *69:253 0.0132126
+12 *37:9 *73:13 0.0132881
+13 *37:19 io_out[22] 0.000262217
+14 *37:19 *38:9 0.00526141
+15 *37:19 *69:189 0
+16 *37:19 *73:9 0
+17 *36:9 *37:9 0.193248
+18 *36:15 *37:19 0
+19 *36:19 *37:19 0.0205045
+*RES
+1 io_in[16] *37:7 16.5536 
+2 *37:7 *37:9 1815.07 
+3 *37:9 *37:19 48.4679 
+4 *37:19 *420:M 2768.03 
+*END
+
+*D_NET *38 0.566377
+*CONN
+*P io_in[17] I
+*I *420:S[0] I *D alu
+*CAP
+1 io_in[17] 0.000749606
+2 *420:S[0] 0.13904
+3 *38:11 0.13904
+4 *38:9 0.0613811
+5 *38:7 0.0621307
+6 *38:9 io_out[22] 9.51322e-05
+7 *38:9 *39:9 0.146629
+8 *38:9 *68:285 0.00601662
+9 *38:9 *68:289 0.000836046
+10 *38:9 *68:291 0.00386881
+11 *38:9 *69:189 0.0012959
+12 *38:9 *69:199 3.1977e-05
+13 *37:19 *38:9 0.00526141
+*RES
+1 io_in[17] *38:7 18.0439 
+2 *38:7 *38:9 289.755 
+3 *38:9 *38:11 3.41 
+4 *38:11 *420:S[0] 2769.85 
+*END
+
+*D_NET *39 0.578996
+*CONN
+*P io_in[18] I
+*I *420:S[1] I *D alu
+*CAP
+1 io_in[18] 0.000719484
+2 *420:S[1] 0.134509
+3 *39:11 0.134509
+4 *39:9 0.023478
+5 *39:7 0.0241975
+6 *39:9 *68:291 0.00608889
+7 *39:9 *69:199 0.00137431
+8 *39:9 *69:229 0.00676421
+9 *39:9 *71:13 0.100726
+10 *38:9 *39:9 0.146629
+*RES
+1 io_in[18] *39:7 17.4368 
+2 *39:7 *39:9 228.498 
+3 *39:9 *39:11 3.41 
+4 *39:11 *420:S[1] 2770.46 
+*END
+
+*D_NET *66 0.498479
+*CONN
+*P io_in[8] I
+*I *420:A[0] I *D alu
+*CAP
+1 io_in[8] 0.14119
+2 *420:A[0] 0.000855661
+3 *66:9 0.0509062
+4 *66:7 0.0500505
+5 *66:5 0.14119
+6 *66:9 *67:9 0.114287
+*RES
+1 io_in[8] *66:5 427.955 
+2 *66:5 *66:7 3.41 
+3 *66:7 *66:9 242.197 
+4 *66:9 *420:A[0] 5.73963 
+*END
+
+*D_NET *67 0.542534
+*CONN
+*P io_in[9] I
+*I *420:A[1] I *D alu
+*CAP
+1 io_in[9] 0.141121
+2 *420:A[1] 0.000769184
+3 *67:9 0.0730021
+4 *67:7 0.0722329
+5 *67:5 0.141121
+6 *66:9 *67:9 0.114287
+*RES
+1 io_in[9] *67:5 427.811 
+2 *67:5 *67:7 3.41 
+3 *67:7 *67:9 279.91 
+4 *67:9 *420:A[1] 5.5955 
+*END
+
+*D_NET *68 1.10402
+*CONN
+*P io_oeb[13] O
+*P io_oeb[14] O
+*P io_oeb[15] O
+*P io_oeb[16] O
+*P io_oeb[17] O
+*P io_oeb[18] O
+*P io_oeb[12] O
+*P io_oeb[11] O
+*P io_oeb[10] O
+*P io_oeb[9] O
+*P io_oeb[8] O
+*P io_oeb[7] O
+*P io_oeb[6] O
+*P io_oeb[5] O
+*P io_oeb[4] O
+*P io_oeb[3] O
+*P io_oeb[2] O
+*P io_oeb[1] O
+*P io_oeb[0] O
+*P io_oeb[32] O
+*P io_oeb[33] O
+*P io_oeb[34] O
+*P io_oeb[35] O
+*P io_oeb[36] O
+*P io_oeb[37] O
+*I *420:IO_BUS[4] O *D alu
+*CAP
+1 io_oeb[13] 0.000720188
+2 io_oeb[14] 0.000729228
+3 io_oeb[15] 0.000573559
+4 io_oeb[16] 0.000652356
+5 io_oeb[17] 0.000652344
+6 io_oeb[18] 0.000622235
+7 io_oeb[12] 0.000783102
+8 io_oeb[11] 0.000761663
+9 io_oeb[10] 0.000761663
+10 io_oeb[9] 0.000729228
+11 io_oeb[8] 0.000768467
+12 io_oeb[7] 0.000758632
+13 io_oeb[6] 0.000761663
+14 io_oeb[5] 0.000750691
+15 io_oeb[4] 0.000729228
+16 io_oeb[3] 0.000729228
+17 io_oeb[2] 0.000760224
+18 io_oeb[1] 0.000890416
+19 io_oeb[0] 0.00208557
+20 io_oeb[32] 0.000800882
+21 io_oeb[33] 0.000787046
+22 io_oeb[34] 0.000844366
+23 io_oeb[35] 0.000733172
+24 io_oeb[36] 0.000724107
+25 io_oeb[37] 0.00102545
+26 *420:IO_BUS[4] 0.000326536
+27 *68:291 0.00677112
+28 *68:289 0.0065495
+29 *68:285 0.00991188
+30 *68:283 0.00981486
+31 *68:275 0.0153531
+32 *68:273 0.0150495
+33 *68:271 0.0109469
+34 *68:265 0.0109817
+35 *68:257 0.0013376
+36 *68:255 0.00839769
+37 *68:253 0.00839769
+38 *68:251 0.000797123
+39 *68:247 0.0077693
+40 *68:237 0.00916855
+41 *68:233 0.00732127
+42 *68:223 0.0146345
+43 *68:213 0.0138721
+44 *68:211 0.00736048
+45 *68:199 0.00956933
+46 *68:189 0.0156113
+47 *68:187 0.00758622
+48 *68:175 0.00807003
+49 *68:165 0.0134132
+50 *68:155 0.00665443
+51 *68:151 0.00555894
+52 *68:141 0.0112435
+53 *68:131 0.0118493
+54 *68:129 0.00576661
+55 *68:117 0.00604776
+56 *68:115 0.00568837
+57 *68:103 0.00883507
+58 *68:91 0.00955264
+59 *68:89 0.130926
+60 *68:79 0.0076878
+61 *68:77 0.00715454
+62 *68:65 0.0083168
+63 *68:63 0.00734372
+64 *68:49 0.000925953
+65 *68:47 0.00711552
+66 *68:37 0.0131913
+67 *68:35 0.00534259
+68 *68:27 0.0020437
+69 *68:13 0.00800249
+70 *68:11 0.00829664
+71 *68:9 0.0109661
+72 *68:7 0.142218
+73 io_oeb[0] *69:1863 0
+74 *68:9 *70:9 0.0332556
+75 *68:13 *69:51 0
+76 *68:13 *69:69 0
+77 *68:13 *70:13 3.04937e-05
+78 *68:13 *81:13 0
+79 *68:27 *70:13 0.00140982
+80 *68:37 *69:69 0.00475827
+81 *68:37 *69:79 0.00952048
+82 *68:47 *69:79 0.00470691
+83 *68:47 *69:89 0.014324
+84 *68:65 *69:89 0.00472183
+85 *68:65 *69:99 0.00776457
+86 *68:65 *69:103 0.00363297
+87 *68:65 *81:13 0
+88 *68:77 *69:103 0.000318012
+89 *68:77 *81:13 0
+90 *68:79 *69:103 0.00417799
+91 *68:79 *69:113 0.0142767
+92 *68:79 *81:13 0
+93 *68:89 *70:9 0.00334484
+94 *68:103 *69:1863 0
+95 *68:103 *69:1873 0
+96 *68:115 *69:1873 0
+97 *68:117 *69:1873 0.00909612
+98 *68:117 *69:1881 0.00487561
+99 *68:129 *69:1881 0.000127398
+100 *68:131 *69:1881 0.00533641
+101 *68:131 *69:1893 0.000578846
+102 *68:131 *69:1895 0.00384577
+103 *68:141 *69:1895 0.00965942
+104 *68:141 *69:1905 0.00486383
+105 *68:151 *69:1905 0.00966335
+106 *68:151 *69:1917 0.000149752
+107 *68:151 *69:1919 0.00197058
+108 *68:155 *69:1919 0.00120169
+109 *68:165 *69:1919 0.00966492
+110 *68:165 *69:1927 0.00485706
+111 *68:175 *69:1927 0.0145232
+112 *68:175 *69:1935 0.00482582
+113 *68:187 *69:1935 0.000159613
+114 *68:189 *69:1935 0.00590436
+115 *68:189 *69:1939 0.00381934
+116 *68:189 *69:1949 0.00486179
+117 *68:199 *69:1949 0.0145137
+118 *68:199 *69:1961 0.00146908
+119 *68:199 *69:1963 0.00191952
+120 *68:211 *69:1963 0.00204383
+121 *68:213 *69:1963 0.0108792
+122 *68:213 *69:1971 0.00480963
+123 *68:223 *69:1971 0.0145227
+124 *68:223 *69:1981 0.00485357
+125 *68:233 *69:1981 0.0145298
+126 *68:233 *69:1991 0.00321845
+127 *68:237 *69:1991 0.000905389
+128 *68:247 *69:1991 0.00814932
+129 *68:247 *69:2003 0.000801979
+130 *68:247 *69:2005 0.00337465
+131 *68:255 *69:2005 0.0142496
+132 *68:255 *69:2009 0
+133 *68:255 *69:2019 0
+134 *68:265 *69:2019 0.000638438
+135 *68:271 io_out[15] 0.0185331
+136 *68:275 *69:253 0.00752809
+137 *68:283 *69:253 0.000681442
+138 *68:285 *69:239 0.00427929
+139 *68:285 *69:243 0.000535993
+140 *68:285 *69:253 0.0244619
+141 *68:289 *69:239 0.00123472
+142 *68:291 *69:229 0.00816957
+143 *68:291 *69:239 0.0223884
+144 *36:9 *68:275 0.00330788
+145 *36:9 *68:291 0.00670025
+146 *37:9 *68:291 0.0124087
+147 *38:9 *68:285 0.00601662
+148 *38:9 *68:289 0.000836046
+149 *38:9 *68:291 0.00386881
+150 *39:9 *68:291 0.00608889
+*RES
+1 *420:IO_BUS[4] *68:7 10.1511 
+2 *68:7 *68:9 51.8629 
+3 *68:9 *68:11 3.41 
+4 *68:11 *68:13 143.411 
+5 *68:13 io_oeb[37] 6.20807 
+6 *68:11 *68:27 35.339 
+7 *68:27 io_oeb[36] 2.00533 
+8 *68:27 *68:35 3.41 
+9 *68:35 *68:37 174.982 
+10 *68:37 io_oeb[35] 5.41533 
+11 *68:37 *68:47 233.268 
+12 *68:47 *68:49 3.41 
+13 *68:49 io_oeb[34] 2.20587 
+14 *68:49 *68:63 3.60113 
+15 *68:63 *68:65 232.054 
+16 *68:65 io_oeb[33] 5.55947 
+17 *68:65 *68:77 7.82143 
+18 *68:77 *68:79 226.107 
+19 *68:79 io_oeb[32] 5.4874 
+20 *68:7 *68:89 399.801 
+21 *68:89 *68:91 3.41 
+22 *68:91 io_oeb[0] 30.4026 
+23 *68:91 *68:103 153.732 
+24 *68:103 io_oeb[1] 5.99187 
+25 *68:103 *68:115 9.66071 
+26 *68:115 *68:117 171.071 
+27 *68:117 io_oeb[2] 5.55947 
+28 *68:117 *68:129 2.21429 
+29 *68:129 *68:131 176.464 
+30 *68:131 io_oeb[3] 5.4874 
+31 *68:131 *68:141 178.018 
+32 *68:141 io_oeb[4] 5.4874 
+33 *68:141 *68:151 163.393 
+34 *68:151 *68:155 15.2857 
+35 *68:155 io_oeb[5] 5.55947 
+36 *68:155 *68:165 178.018 
+37 *68:165 io_oeb[6] 5.55947 
+38 *68:165 *68:175 236.911 
+39 *68:175 io_oeb[7] 5.55947 
+40 *68:175 *68:187 2.60714 
+41 *68:187 *68:189 235.571 
+42 *68:189 io_oeb[8] 5.4874 
+43 *68:189 *68:199 237.518 
+44 *68:199 io_oeb[9] 5.4874 
+45 *68:199 *68:211 45.3214 
+46 *68:211 *68:213 192.25 
+47 *68:213 io_oeb[10] 5.55947 
+48 *68:213 *68:223 237.518 
+49 *68:223 io_oeb[11] 5.55947 
+50 *68:223 *68:233 217.482 
+51 *68:233 *68:237 20.6964 
+52 *68:237 io_oeb[12] 5.63153 
+53 *68:237 *68:247 236.911 
+54 *68:247 *68:251 3.60113 
+55 *68:251 *68:253 3.41 
+56 *68:253 *68:255 237.518 
+57 *68:255 *68:257 3.41 
+58 *68:257 *68:265 21.3166 
+59 *68:265 *68:271 48.3443 
+60 *68:271 *68:273 3.41 
+61 *68:273 *68:275 49.8451 
+62 *68:275 *68:283 9.21522 
+63 *68:283 *68:285 50.854 
+64 *68:285 *68:289 3.47957 
+65 *68:289 *68:291 47.647 
+66 *68:291 io_oeb[18] 15.6154 
+67 *68:285 io_oeb[17] 16.2225 
+68 *68:283 io_oeb[16] 16.2225 
+69 *68:271 io_oeb[15] 11.5982 
+70 *68:257 io_oeb[14] 2.0774 
+71 *68:251 io_oeb[13] 2.0774 
+*END
+
+*D_NET *69 1.79839
+*CONN
+*P user_irq[1] O
+*P user_irq[2] O
+*P user_irq[0] O
+*P io_out[2] O
+*P io_out[6] O
+*P io_out[7] O
+*P io_out[10] O
+*P io_out[15] O
+*P io_out[14] O
+*P io_out[13] O
+*P io_out[12] O
+*P io_out[11] O
+*P io_out[9] O
+*P io_out[8] O
+*P io_out[5] O
+*P io_out[4] O
+*P io_out[3] O
+*P io_out[1] O
+*P io_out[0] O
+*P la_data_out[127] O
+*P la_data_out[126] O
+*P la_data_out[125] O
+*P la_data_out[124] O
+*P la_data_out[123] O
+*P la_data_out[122] O
+*P la_data_out[121] O
+*P la_data_out[120] O
+*P la_data_out[119] O
+*P la_data_out[118] O
+*P la_data_out[117] O
+*P la_data_out[116] O
+*P la_data_out[115] O
+*P la_data_out[114] O
+*P la_data_out[113] O
+*P la_data_out[112] O
+*P la_data_out[111] O
+*P la_data_out[110] O
+*P la_data_out[109] O
+*P la_data_out[108] O
+*P la_data_out[107] O
+*P la_data_out[106] O
+*P la_data_out[105] O
+*P la_data_out[104] O
+*P la_data_out[103] O
+*P la_data_out[102] O
+*P la_data_out[101] O
+*P la_data_out[100] O
+*P la_data_out[99] O
+*P la_data_out[98] O
+*P la_data_out[97] O
+*P la_data_out[96] O
+*P la_data_out[95] O
+*P la_data_out[94] O
+*P la_data_out[93] O
+*P la_data_out[92] O
+*P la_data_out[91] O
+*P la_data_out[90] O
+*P la_data_out[89] O
+*P la_data_out[88] O
+*P la_data_out[87] O
+*P la_data_out[86] O
+*P la_data_out[85] O
+*P la_data_out[84] O
+*P la_data_out[83] O
+*P la_data_out[82] O
+*P la_data_out[81] O
+*P la_data_out[80] O
+*P la_data_out[79] O
+*P la_data_out[78] O
+*P la_data_out[77] O
+*P la_data_out[76] O
+*P la_data_out[75] O
+*P la_data_out[74] O
+*P la_data_out[73] O
+*P la_data_out[72] O
+*P la_data_out[71] O
+*P la_data_out[70] O
+*P la_data_out[69] O
+*P la_data_out[68] O
+*P la_data_out[67] O
+*P la_data_out[66] O
+*P la_data_out[65] O
+*P la_data_out[64] O
+*P la_data_out[63] O
+*P la_data_out[62] O
+*P la_data_out[61] O
+*P la_data_out[60] O
+*P la_data_out[59] O
+*P la_data_out[58] O
+*P la_data_out[57] O
+*P la_data_out[56] O
+*P la_data_out[55] O
+*P la_data_out[54] O
+*P la_data_out[53] O
+*P la_data_out[52] O
+*P la_data_out[51] O
+*P la_data_out[50] O
+*P la_data_out[49] O
+*P la_data_out[48] O
+*P la_data_out[47] O
+*P la_data_out[46] O
+*P la_data_out[45] O
+*P la_data_out[44] O
+*P la_data_out[43] O
+*P la_data_out[42] O
+*P la_data_out[41] O
+*P la_data_out[40] O
+*P la_data_out[39] O
+*P la_data_out[38] O
+*P la_data_out[37] O
+*P la_data_out[36] O
+*P la_data_out[35] O
+*P la_data_out[34] O
+*P la_data_out[33] O
+*P la_data_out[32] O
+*P la_data_out[31] O
+*P la_data_out[30] O
+*P la_data_out[29] O
+*P la_data_out[28] O
+*P la_data_out[27] O
+*P la_data_out[26] O
+*P la_data_out[25] O
+*P la_data_out[24] O
+*P la_data_out[23] O
+*P la_data_out[22] O
+*P la_data_out[21] O
+*P la_data_out[20] O
+*P la_data_out[19] O
+*P la_data_out[18] O
+*P la_data_out[17] O
+*P la_data_out[16] O
+*P la_data_out[15] O
+*P la_data_out[14] O
+*P la_data_out[13] O
+*P la_data_out[12] O
+*P la_data_out[11] O
+*P la_data_out[10] O
+*P la_data_out[9] O
+*P la_data_out[8] O
+*P la_data_out[7] O
+*P la_data_out[6] O
+*P la_data_out[5] O
+*P la_data_out[4] O
+*P la_data_out[3] O
+*P la_data_out[2] O
+*P la_data_out[1] O
+*P la_data_out[0] O
+*P wbs_dat_o[31] O
+*P wbs_dat_o[30] O
+*P wbs_dat_o[29] O
+*P wbs_dat_o[28] O
+*P wbs_dat_o[27] O
+*P wbs_dat_o[26] O
+*P wbs_dat_o[25] O
+*P wbs_dat_o[24] O
+*P wbs_dat_o[23] O
+*P wbs_dat_o[22] O
+*P wbs_dat_o[21] O
+*P wbs_dat_o[20] O
+*P wbs_dat_o[19] O
+*P wbs_dat_o[18] O
+*P wbs_dat_o[17] O
+*P wbs_dat_o[16] O
+*P wbs_dat_o[15] O
+*P wbs_dat_o[14] O
+*P wbs_dat_o[13] O
+*P wbs_dat_o[12] O
+*P wbs_dat_o[11] O
+*P wbs_dat_o[10] O
+*P wbs_dat_o[9] O
+*P wbs_dat_o[8] O
+*P wbs_dat_o[7] O
+*P wbs_dat_o[6] O
+*P wbs_dat_o[5] O
+*P wbs_dat_o[4] O
+*P wbs_dat_o[3] O
+*P wbs_dat_o[2] O
+*P wbs_dat_o[1] O
+*P wbs_dat_o[0] O
+*P io_oeb[23] O
+*P io_out[16] O
+*P io_out[17] O
+*P io_out[18] O
+*P io_oeb[19] O
+*P io_oeb[20] O
+*P io_oeb[21] O
+*P io_oeb[22] O
+*P io_oeb[24] O
+*P io_oeb[25] O
+*P io_oeb[26] O
+*P io_out[30] O
+*P io_out[31] O
+*P io_out[32] O
+*P io_out[33] O
+*P io_out[34] O
+*P io_out[35] O
+*P io_out[36] O
+*P io_out[37] O
+*P wbs_ack_o O
+*I *420:IO_BUS[3] O *D alu
+*CAP
+1 user_irq[1] 4.40886e-05
+2 user_irq[2] 0.000456234
+3 user_irq[0] 4.17522e-05
+4 io_out[2] 0.000729228
+5 io_out[6] 0.000759623
+6 io_out[7] 0.000729228
+7 io_out[10] 0.000768467
+8 io_out[15] 0.00674619
+9 io_out[14] 0.000890416
+10 io_out[13] 0.000768467
+11 io_out[12] 0.000729228
+12 io_out[11] 0.000729228
+13 io_out[9] 0.000761663
+14 io_out[8] 0.000761663
+15 io_out[5] 0.000805532
+16 io_out[4] 0.000761663
+17 io_out[3] 0.000783102
+18 io_out[1] 0.000729228
+19 io_out[0] 0.000729228
+20 la_data_out[127] 0.000542689
+21 la_data_out[126] 0.000542689
+22 la_data_out[125] 0.000542689
+23 la_data_out[124] 0.000542689
+24 la_data_out[123] 0.000542689
+25 la_data_out[122] 0.000542689
+26 la_data_out[121] 0.000542689
+27 la_data_out[120] 0.000542689
+28 la_data_out[119] 0.000555841
+29 la_data_out[118] 0.000555841
+30 la_data_out[117] 0.000555841
+31 la_data_out[116] 0.000542689
+32 la_data_out[115] 0.000542689
+33 la_data_out[114] 0.000542689
+34 la_data_out[113] 0.000542689
+35 la_data_out[112] 0.000555841
+36 la_data_out[111] 0.000555841
+37 la_data_out[110] 0.000555841
+38 la_data_out[109] 0.000555841
+39 la_data_out[108] 0.000555841
+40 la_data_out[107] 0.000555841
+41 la_data_out[106] 0.000542689
+42 la_data_out[105] 0.000542689
+43 la_data_out[104] 0.000555841
+44 la_data_out[103] 0.000555841
+45 la_data_out[102] 0.000555841
+46 la_data_out[101] 0.000555841
+47 la_data_out[100] 0.000542689
+48 la_data_out[99] 0.000542689
+49 la_data_out[98] 0.000542689
+50 la_data_out[97] 0.000542689
+51 la_data_out[96] 0.000542689
+52 la_data_out[95] 0.000542689
+53 la_data_out[94] 0.000555841
+54 la_data_out[93] 0.000542689
+55 la_data_out[92] 0.000542689
+56 la_data_out[91] 0.000542689
+57 la_data_out[90] 0.000542689
+58 la_data_out[89] 0.000542689
+59 la_data_out[88] 0.000542689
+60 la_data_out[87] 0.000542689
+61 la_data_out[86] 0.000542689
+62 la_data_out[85] 0.000542689
+63 la_data_out[84] 0.000542689
+64 la_data_out[83] 0.000542689
+65 la_data_out[82] 0.000542689
+66 la_data_out[81] 0.000542689
+67 la_data_out[80] 0.000542689
+68 la_data_out[79] 0.000542689
+69 la_data_out[78] 0.000542689
+70 la_data_out[77] 0.000542689
+71 la_data_out[76] 0.000542689
+72 la_data_out[75] 0.000542689
+73 la_data_out[74] 0.000542689
+74 la_data_out[73] 0.000542689
+75 la_data_out[72] 0.000542689
+76 la_data_out[71] 0.000542689
+77 la_data_out[70] 0.000542689
+78 la_data_out[69] 0.000542689
+79 la_data_out[68] 0.000542689
+80 la_data_out[67] 0.000542689
+81 la_data_out[66] 0.000542689
+82 la_data_out[65] 0.000542689
+83 la_data_out[64] 0.000542689
+84 la_data_out[63] 0.000542689
+85 la_data_out[62] 0.000542689
+86 la_data_out[61] 0.000542689
+87 la_data_out[60] 0.000542689
+88 la_data_out[59] 0.000542689
+89 la_data_out[58] 0.000542689
+90 la_data_out[57] 0.000542689
+91 la_data_out[56] 0.000542689
+92 la_data_out[55] 0.000542689
+93 la_data_out[54] 0.000542689
+94 la_data_out[53] 0.000542689
+95 la_data_out[52] 0.000542689
+96 la_data_out[51] 0.000542689
+97 la_data_out[50] 0.000542689
+98 la_data_out[49] 0.000542689
+99 la_data_out[48] 0.000555841
+100 la_data_out[47] 0.000555841
+101 la_data_out[46] 0.000555841
+102 la_data_out[45] 0.000542689
+103 la_data_out[44] 0.000542689
+104 la_data_out[43] 0.000542689
+105 la_data_out[42] 0.000555841
+106 la_data_out[41] 0.000555841
+107 la_data_out[40] 0.000555841
+108 la_data_out[39] 0.000555841
+109 la_data_out[38] 0.000555841
+110 la_data_out[37] 0.000542689
+111 la_data_out[36] 0.000542689
+112 la_data_out[35] 0.000542689
+113 la_data_out[34] 0.000542689
+114 la_data_out[33] 0.000555841
+115 la_data_out[32] 0.000555841
+116 la_data_out[31] 0.000555841
+117 la_data_out[30] 0.000542689
+118 la_data_out[29] 0.000542689
+119 la_data_out[28] 0.000542689
+120 la_data_out[27] 0.000542689
+121 la_data_out[26] 0.000542689
+122 la_data_out[25] 0.000542689
+123 la_data_out[24] 0.000542689
+124 la_data_out[23] 0.000542689
+125 la_data_out[22] 0.000542689
+126 la_data_out[21] 0.000542689
+127 la_data_out[20] 0.000542689
+128 la_data_out[19] 0.000542689
+129 la_data_out[18] 0.000542689
+130 la_data_out[17] 0.000542689
+131 la_data_out[16] 0.000542689
+132 la_data_out[15] 0.000542689
+133 la_data_out[14] 0.000542689
+134 la_data_out[13] 0.000542689
+135 la_data_out[12] 0.000542689
+136 la_data_out[11] 0.000542689
+137 la_data_out[10] 0.000542689
+138 la_data_out[9] 0.000542689
+139 la_data_out[8] 0.000542689
+140 la_data_out[7] 0.000542689
+141 la_data_out[6] 0.000542689
+142 la_data_out[5] 0.000542689
+143 la_data_out[4] 0.000542689
+144 la_data_out[3] 0.000542689
+145 la_data_out[2] 0.000542689
+146 la_data_out[1] 0.000542689
+147 la_data_out[0] 0.000542689
+148 wbs_dat_o[31] 0.000555841
+149 wbs_dat_o[30] 0.000555841
+150 wbs_dat_o[29] 0.000555841
+151 wbs_dat_o[28] 0.000555841
+152 wbs_dat_o[27] 0.000555841
+153 wbs_dat_o[26] 0.000542689
+154 wbs_dat_o[25] 0.000542689
+155 wbs_dat_o[24] 0.000555841
+156 wbs_dat_o[23] 0.000555841
+157 wbs_dat_o[22] 0.000555841
+158 wbs_dat_o[21] 0.000555841
+159 wbs_dat_o[20] 0.000555841
+160 wbs_dat_o[19] 0.000542689
+161 wbs_dat_o[18] 0.000542689
+162 wbs_dat_o[17] 0.000542689
+163 wbs_dat_o[16] 0.000542689
+164 wbs_dat_o[15] 0.000542689
+165 wbs_dat_o[14] 0.000555841
+166 wbs_dat_o[13] 0.000555841
+167 wbs_dat_o[12] 0.000542689
+168 wbs_dat_o[11] 0.000542689
+169 wbs_dat_o[10] 0.000542689
+170 wbs_dat_o[9] 0.000542689
+171 wbs_dat_o[8] 0.000542689
+172 wbs_dat_o[7] 0.000542689
+173 wbs_dat_o[6] 0.000542689
+174 wbs_dat_o[5] 0.000542689
+175 wbs_dat_o[4] 0.000542689
+176 wbs_dat_o[3] 0.000555841
+177 wbs_dat_o[2] 0.000542689
+178 wbs_dat_o[1] 0.000542689
+179 wbs_dat_o[0] 0.000542689
+180 io_oeb[23] 0.00072646
+181 io_out[16] 0.000622235
+182 io_out[17] 0.000614509
+183 io_out[18] 0.000587464
+184 io_oeb[19] 0.000573559
+185 io_oeb[20] 0.000573559
+186 io_oeb[21] 0.000573559
+187 io_oeb[22] 0.000572384
+188 io_oeb[24] 0.000733172
+189 io_oeb[25] 0.000733172
+190 io_oeb[26] 0.000766729
+191 io_out[30] 0.000754634
+192 io_out[31] 0.000800882
+193 io_out[32] 0.000733172
+194 io_out[33] 0.000766729
+195 io_out[34] 0.000754634
+196 io_out[35] 0.000800882
+197 io_out[36] 0.000765607
+198 io_out[37] 0.000823207
+199 wbs_ack_o 0.000704957
+200 *420:IO_BUS[3] 0.00809188
+201 *69:2075 0.000796033
+202 *69:2059 0.000839608
+203 *69:2019 0.0101471
+204 *69:2009 0.00459855
+205 *69:2005 0.00688182
+206 *69:2003 0.00718621
+207 *69:1991 0.00910223
+208 *69:1981 0.0157009
+209 *69:1971 0.0152119
+210 *69:1969 0.00723312
+211 *69:1967 0.000859047
+212 *69:1963 0.00698667
+213 *69:1961 0.00747226
+214 *69:1949 0.00858241
+215 *69:1939 0.00945627
+216 *69:1935 0.00756496
+217 *69:1933 0.00619189
+218 *69:1929 0.000806188
+219 *69:1927 0.00724562
+220 *69:1925 0.00724562
+221 *69:1923 0.000841209
+222 *69:1919 0.00555129
+223 *69:1917 0.00555436
+224 *69:1905 0.00631678
+225 *69:1895 0.0112254
+226 *69:1893 0.00548301
+227 *69:1881 0.00693598
+228 *69:1879 0.00578398
+229 *69:1875 0.000806188
+230 *69:1873 0.00664413
+231 *69:1863 0.016038
+232 *69:1853 0.0130778
+233 *69:1851 0.00519172
+234 *69:1839 0.00246884
+235 *69:1829 0.00240703
+236 *69:1819 0.00249337
+237 *69:1809 0.00260132
+238 *69:1799 0.00260132
+239 *69:1789 0.00257972
+240 *69:1779 0.00257972
+241 *69:1769 0.00259879
+242 *69:1759 0.0026519
+243 *69:1749 0.00259361
+244 *69:1739 0.00253131
+245 *69:1729 0.00244768
+246 *69:1719 0.00249337
+247 *69:1709 0.00257972
+248 *69:1699 0.00259879
+249 *69:1689 0.00261774
+250 *69:1679 0.00259361
+251 *69:1669 0.00260609
+252 *69:1659 0.00257194
+253 *69:1649 0.00257201
+254 *69:1639 0.00260697
+255 *69:1629 0.00251246
+256 *69:1619 0.00249084
+257 *69:1609 0.00258528
+258 *69:1599 0.00257194
+259 *69:1589 0.00257194
+260 *69:1579 0.0025745
+261 *69:1569 0.00258806
+262 *69:1559 0.00264632
+263 *69:1549 0.00260132
+264 *69:1539 0.00257972
+265 *69:1529 0.00249337
+266 *69:1519 0.00242606
+267 *69:1509 0.00251225
+268 *69:1499 0.00258806
+269 *69:1489 0.00262296
+270 *69:1479 0.00260132
+271 *69:1469 0.00260308
+272 *69:1459 0.00257972
+273 *69:1449 0.00260132
+274 *69:1439 0.00260132
+275 *69:1429 0.00249337
+276 *69:1419 0.00240703
+277 *69:1409 0.00249337
+278 *69:1399 0.00257972
+279 *69:1389 0.00257972
+280 *69:1379 0.00260132
+281 *69:1369 0.00260132
+282 *69:1359 0.00260308
+283 *69:1349 0.00257972
+284 *69:1339 0.00260132
+285 *69:1329 0.00251497
+286 *69:1319 0.00240703
+287 *69:1309 0.00251497
+288 *69:1299 0.00260132
+289 *69:1289 0.00257972
+290 *69:1279 0.00257972
+291 *69:1269 0.00262467
+292 *69:1259 0.00262291
+293 *69:1249 0.00260132
+294 *69:1239 0.00257972
+295 *69:1229 0.00249337
+296 *69:1219 0.00240703
+297 *69:1209 0.00249337
+298 *69:1199 0.00260132
+299 *69:1189 0.00262291
+300 *69:1179 0.00260132
+301 *69:1169 0.00257972
+302 *69:1159 0.00260308
+303 *69:1149 0.00260132
+304 *69:1139 0.00260137
+305 *69:1129 0.00249342
+306 *69:1119 0.00240703
+307 *69:1109 0.00249337
+308 *69:1099 0.00257972
+309 *69:1089 0.00257972
+310 *69:1079 0.00260132
+311 *69:1069 0.00262472
+312 *69:1059 0.00256645
+313 *69:1049 0.00257448
+314 *69:1039 0.00257194
+315 *69:1029 0.0025637
+316 *69:1019 0.00248007
+317 *69:1009 0.00251497
+318 *69:999 0.00259879
+319 *69:989 0.00258535
+320 *69:979 0.00260617
+321 *69:969 0.00257194
+322 *69:959 0.00259353
+323 *69:949 0.00260689
+324 *69:939 0.00257721
+325 *69:929 0.00257972
+326 *69:919 0.00249337
+327 *69:909 0.00245845
+328 *69:899 0.00255288
+329 *69:889 0.00259353
+330 *69:879 0.00260689
+331 *69:869 0.00261137
+332 *69:859 0.00257972
+333 *69:849 0.00257972
+334 *69:839 0.00260132
+335 *69:829 0.00262291
+336 *69:819 0.00251497
+337 *69:809 0.00240703
+338 *69:799 0.00249337
+339 *69:789 0.00257972
+340 *69:779 0.00260308
+341 *69:769 0.00260132
+342 *69:759 0.00262291
+343 *69:749 0.00260132
+344 *69:739 0.00257972
+345 *69:729 0.00257972
+346 *69:719 0.00249337
+347 *69:709 0.00240703
+348 *69:699 0.00251497
+349 *69:689 0.00262291
+350 *69:679 0.00260132
+351 *69:669 0.00260308
+352 *69:659 0.00257972
+353 *69:649 0.00260132
+354 *69:639 0.00260132
+355 *69:629 0.00257972
+356 *69:619 0.00249337
+357 *69:609 0.00240703
+358 *69:599 0.00249337
+359 *69:589 0.00257972
+360 *69:579 0.00262467
+361 *69:569 0.00228436
+362 *69:559 0.00227084
+363 *69:549 0.00257194
+364 *69:539 0.00257194
+365 *69:529 0.00259361
+366 *69:519 0.00261776
+367 *69:509 0.00253582
+368 *69:499 0.00248005
+369 *69:489 0.00257448
+370 *69:479 0.00257194
+371 *69:469 0.00257194
+372 *69:459 0.00259361
+373 *69:449 0.00261776
+374 *69:439 0.00259881
+375 *69:429 0.00257972
+376 *69:419 0.00257972
+377 *69:409 0.00249337
+378 *69:399 0.00246021
+379 *69:389 0.00189438
+380 *69:253 0.0112627
+381 *69:243 0.0116919
+382 *69:239 0.0111267
+383 *69:229 0.0267488
+384 *69:219 0.0281927
+385 *69:209 0.024104
+386 *69:199 0.0232984
+387 *69:189 0.027317
+388 *69:187 0.0154025
+389 *69:185 0.0100305
+390 *69:183 0.0105791
+391 *69:173 0.00200822
+392 *69:171 0.0113207
+393 *69:161 0.0233758
+394 *69:151 0.0425063
+395 *69:149 0.0312501
+396 *69:137 0.00869975
+397 *69:127 0.0173403
+398 *69:125 0.0103145
+399 *69:113 0.0098002
+400 *69:103 0.0133463
+401 *69:101 0.00442651
+402 *69:99 0.00292615
+403 *69:89 0.0107679
+404 *69:79 0.013234
+405 *69:69 0.0135133
+406 *69:67 0.00742783
+407 *69:55 0.000975045
+408 *69:51 0.00378454
+409 *69:49 0.0036327
+410 *69:37 0.00258171
+411 *69:35 0.00375327
+412 *69:33 0.00318699
+413 *69:31 0.00322764
+414 *69:29 0.00331381
+415 *69:27 0.00284667
+416 *69:25 0.00240703
+417 *69:23 0.00251673
+418 *69:21 0.00257972
+419 *69:19 0.00260132
+420 *69:17 0.00260132
+421 *69:15 0.00257972
+422 *69:13 0.00257972
+423 *69:11 0.00259881
+424 *69:9 0.00226813
+425 *69:7 0.00102787
+426 *69:5 0.00809188
+427 *69:69 *81:13 0
+428 *69:79 *81:13 0
+429 *69:89 *81:13 0
+430 *69:113 *81:13 0
+431 *69:125 *81:13 0
+432 *69:127 *70:35 0.00455834
+433 *69:127 *81:13 0
+434 *69:137 *70:35 0.0142742
+435 *69:137 *70:49 0.00476612
+436 *69:137 *81:13 0
+437 *69:149 *70:49 0.00215732
+438 *69:151 *70:49 0.00678782
+439 *69:151 *70:61 0.00111641
+440 *69:151 *70:63 0.0169805
+441 *69:151 *70:73 0.0190182
+442 *69:189 io_out[23] 0.00176213
+443 *69:199 *71:13 0.000486393
+444 *69:199 *72:13 0.00039888
+445 *69:199 *73:13 0.0252503
+446 *69:209 *72:13 0.0138611
+447 *69:209 *73:13 0.00820388
+448 *69:219 *71:13 0.00906421
+449 *69:219 *72:13 0.00464111
+450 *69:229 *71:13 0.00300831
+451 io_oeb[0] *69:1863 0
+452 *36:9 *69:209 0.00498377
+453 *36:9 *69:219 0.00663462
+454 *36:9 *69:229 0.00662681
+455 *36:9 *69:239 0.0019604
+456 *36:9 *69:243 0.000105136
+457 *36:9 *69:253 0.00712368
+458 *36:19 *69:189 0
+459 *37:9 *69:209 0.0107482
+460 *37:9 *69:219 0.0143085
+461 *37:9 *69:229 0.0142916
+462 *37:9 *69:239 0.00422124
+463 *37:9 *69:253 0.0132126
+464 *37:19 *69:189 0
+465 *38:9 *69:189 0.0012959
+466 *38:9 *69:199 3.1977e-05
+467 *39:9 *69:199 0.00137431
+468 *39:9 *69:229 0.00676421
+469 *68:13 *69:51 0
+470 *68:13 *69:69 0
+471 *68:37 *69:69 0.00475827
+472 *68:37 *69:79 0.00952048
+473 *68:47 *69:79 0.00470691
+474 *68:47 *69:89 0.014324
+475 *68:65 *69:89 0.00472183
+476 *68:65 *69:99 0.00776457
+477 *68:65 *69:103 0.00363297
+478 *68:77 *69:103 0.000318012
+479 *68:79 *69:103 0.00417799
+480 *68:79 *69:113 0.0142767
+481 *68:103 *69:1863 0
+482 *68:103 *69:1873 0
+483 *68:115 *69:1873 0
+484 *68:117 *69:1873 0.00909612
+485 *68:117 *69:1881 0.00487561
+486 *68:129 *69:1881 0.000127398
+487 *68:131 *69:1881 0.00533641
+488 *68:131 *69:1893 0.000578846
+489 *68:131 *69:1895 0.00384577
+490 *68:141 *69:1895 0.00965942
+491 *68:141 *69:1905 0.00486383
+492 *68:151 *69:1905 0.00966335
+493 *68:151 *69:1917 0.000149752
+494 *68:151 *69:1919 0.00197058
+495 *68:155 *69:1919 0.00120169
+496 *68:165 *69:1919 0.00966492
+497 *68:165 *69:1927 0.00485706
+498 *68:175 *69:1927 0.0145232
+499 *68:175 *69:1935 0.00482582
+500 *68:187 *69:1935 0.000159613
+501 *68:189 *69:1935 0.00590436
+502 *68:189 *69:1939 0.00381934
+503 *68:189 *69:1949 0.00486179
+504 *68:199 *69:1949 0.0145137
+505 *68:199 *69:1961 0.00146908
+506 *68:199 *69:1963 0.00191952
+507 *68:211 *69:1963 0.00204383
+508 *68:213 *69:1963 0.0108792
+509 *68:213 *69:1971 0.00480963
+510 *68:223 *69:1971 0.0145227
+511 *68:223 *69:1981 0.00485357
+512 *68:233 *69:1981 0.0145298
+513 *68:233 *69:1991 0.00321845
+514 *68:237 *69:1991 0.000905389
+515 *68:247 *69:1991 0.00814932
+516 *68:247 *69:2003 0.000801979
+517 *68:247 *69:2005 0.00337465
+518 *68:255 *69:2005 0.0142496
+519 *68:255 *69:2009 0
+520 *68:255 *69:2019 0
+521 *68:265 *69:2019 0.000638438
+522 *68:271 io_out[15] 0.0185331
+523 *68:275 *69:253 0.00752809
+524 *68:283 *69:253 0.000681442
+525 *68:285 *69:239 0.00427929
+526 *68:285 *69:243 0.000535993
+527 *68:285 *69:253 0.0244619
+528 *68:289 *69:239 0.00123472
+529 *68:291 *69:229 0.00816957
+530 *68:291 *69:239 0.0223884
+*RES
+1 *420:IO_BUS[3] *69:5 166.42 
+2 *69:5 *69:7 3.41 
+3 *69:7 *69:9 1.9928 
+4 *69:9 *69:11 2.8576 
+5 *69:11 *69:13 2.78553 
+6 *69:13 *69:15 2.8576 
+7 *69:15 *69:17 2.78553 
+8 *69:17 *69:19 2.8576 
+9 *69:19 *69:21 2.78553 
+10 *69:21 *69:23 2.8576 
+11 *69:23 *69:25 2.8576 
+12 *69:25 *69:27 2.78553 
+13 *69:27 *69:29 3.7224 
+14 *69:29 *69:31 3.79447 
+15 *69:31 *69:33 3.7224 
+16 *69:33 *69:35 3.79447 
+17 *69:35 *69:37 5.16373 
+18 *69:37 wbs_ack_o 14.8805 
+19 *69:37 *69:49 3.41 
+20 *69:49 *69:51 74.8036 
+21 *69:51 *69:55 3.8894 
+22 *69:55 io_out[37] 2.27793 
+23 *69:55 *69:67 3.41 
+24 *69:67 *69:69 174.375 
+25 *69:69 io_out[36] 5.4874 
+26 *69:69 *69:79 174.375 
+27 *69:79 io_out[35] 5.4874 
+28 *69:79 *69:89 233.268 
+29 *69:89 io_out[34] 5.4874 
+30 *69:89 *69:99 95.2857 
+31 *69:99 *69:101 0.535714 
+32 *69:101 *69:103 137.5 
+33 *69:103 io_out[33] 5.41533 
+34 *69:103 *69:113 233.268 
+35 *69:113 io_out[32] 5.41533 
+36 *69:113 *69:125 18.2679 
+37 *69:125 *69:127 215.054 
+38 *69:127 io_out[31] 5.4874 
+39 *69:127 *69:137 233.268 
+40 *69:137 io_out[30] 5.4874 
+41 *69:137 *69:149 26.9643 
+42 *69:149 *69:151 846.286 
+43 *69:151 io_oeb[26] 5.41533 
+44 *69:151 *69:161 233.268 
+45 *69:161 io_oeb[25] 5.41533 
+46 *69:161 *69:171 232.661 
+47 *69:171 *69:173 3.41 
+48 *69:173 io_oeb[24] 2.00533 
+49 *69:173 *69:183 7.20447 
+50 *69:183 *69:185 191.375 
+51 *69:185 *69:187 3.41 
+52 *69:187 *69:189 51.2864 
+53 *69:189 io_oeb[22] 15.0082 
+54 *69:189 *69:199 50.854 
+55 *69:199 io_oeb[21] 15.0082 
+56 *69:199 *69:209 50.9261 
+57 *69:209 io_oeb[20] 15.0082 
+58 *69:209 *69:219 50.854 
+59 *69:219 io_oeb[19] 15.0082 
+60 *69:219 *69:229 63.6098 
+61 *69:229 io_out[18] 15.0082 
+62 *69:229 *69:239 50.0252 
+63 *69:239 *69:243 1.0293 
+64 *69:243 io_out[17] 15.6154 
+65 *69:243 *69:253 50.854 
+66 *69:253 io_out[16] 15.6154 
+67 *69:185 io_oeb[23] 15.7768 
+68 *69:35 wbs_dat_o[0] 14.4011 
+69 *69:33 wbs_dat_o[1] 14.4011 
+70 *69:31 wbs_dat_o[2] 14.4011 
+71 *69:29 wbs_dat_o[3] 14.4011 
+72 *69:27 wbs_dat_o[4] 14.4011 
+73 *69:25 wbs_dat_o[5] 14.4011 
+74 *69:23 wbs_dat_o[6] 14.4011 
+75 *69:21 wbs_dat_o[7] 14.4011 
+76 *69:19 wbs_dat_o[8] 14.4011 
+77 *69:17 wbs_dat_o[9] 14.4011 
+78 *69:15 wbs_dat_o[10] 14.4011 
+79 *69:13 wbs_dat_o[11] 14.4011 
+80 *69:11 wbs_dat_o[12] 14.4011 
+81 *69:9 wbs_dat_o[13] 14.4011 
+82 *69:7 *69:389 0.839733 
+83 *69:389 wbs_dat_o[14] 14.4011 
+84 *69:389 *69:399 2.8576 
+85 *69:399 wbs_dat_o[15] 14.4011 
+86 *69:399 *69:409 2.8576 
+87 *69:409 wbs_dat_o[16] 14.4011 
+88 *69:409 *69:419 2.78553 
+89 *69:419 wbs_dat_o[17] 14.4011 
+90 *69:419 *69:429 2.8576 
+91 *69:429 wbs_dat_o[18] 14.4011 
+92 *69:429 *69:439 2.78553 
+93 *69:439 wbs_dat_o[19] 14.4011 
+94 *69:439 *69:449 2.8576 
+95 *69:449 wbs_dat_o[20] 14.4011 
+96 *69:449 *69:459 2.78553 
+97 *69:459 wbs_dat_o[21] 14.4011 
+98 *69:459 *69:469 2.8576 
+99 *69:469 wbs_dat_o[22] 14.4011 
+100 *69:469 *69:479 2.78553 
+101 *69:479 wbs_dat_o[23] 14.4011 
+102 *69:479 *69:489 2.8576 
+103 *69:489 wbs_dat_o[24] 14.4011 
+104 *69:489 *69:499 2.78553 
+105 *69:499 wbs_dat_o[25] 14.4011 
+106 *69:499 *69:509 2.8576 
+107 *69:509 wbs_dat_o[26] 14.4011 
+108 *69:509 *69:519 2.8576 
+109 *69:519 wbs_dat_o[27] 14.4011 
+110 *69:519 *69:529 2.78553 
+111 *69:529 wbs_dat_o[28] 14.4011 
+112 *69:529 *69:539 2.8576 
+113 *69:539 wbs_dat_o[29] 14.4011 
+114 *69:539 *69:549 2.78553 
+115 *69:549 wbs_dat_o[30] 14.4011 
+116 *69:549 *69:559 2.8576 
+117 *69:559 wbs_dat_o[31] 14.4011 
+118 *69:559 *69:569 1.84867 
+119 *69:569 la_data_out[0] 14.4011 
+120 *69:569 *69:579 2.8576 
+121 *69:579 la_data_out[1] 14.4011 
+122 *69:579 *69:589 2.8576 
+123 *69:589 la_data_out[2] 14.4011 
+124 *69:589 *69:599 2.78553 
+125 *69:599 la_data_out[3] 14.4011 
+126 *69:599 *69:609 2.8576 
+127 *69:609 la_data_out[4] 14.4011 
+128 *69:609 *69:619 2.78553 
+129 *69:619 la_data_out[5] 14.4011 
+130 *69:619 *69:629 2.8576 
+131 *69:629 la_data_out[6] 14.4011 
+132 *69:629 *69:639 2.78553 
+133 *69:639 la_data_out[7] 14.4011 
+134 *69:639 *69:649 2.8576 
+135 *69:649 la_data_out[8] 14.4011 
+136 *69:649 *69:659 2.78553 
+137 *69:659 la_data_out[9] 14.4011 
+138 *69:659 *69:669 2.8576 
+139 *69:669 la_data_out[10] 14.4011 
+140 *69:669 *69:679 2.8576 
+141 *69:679 la_data_out[11] 14.4011 
+142 *69:679 *69:689 2.78553 
+143 *69:689 la_data_out[12] 14.4011 
+144 *69:689 *69:699 2.8576 
+145 *69:699 la_data_out[13] 14.4011 
+146 *69:699 *69:709 2.78553 
+147 *69:709 la_data_out[14] 14.4011 
+148 *69:709 *69:719 2.8576 
+149 *69:719 la_data_out[15] 14.4011 
+150 *69:719 *69:729 2.78553 
+151 *69:729 la_data_out[16] 14.4011 
+152 *69:729 *69:739 2.8576 
+153 *69:739 la_data_out[17] 14.4011 
+154 *69:739 *69:749 2.78553 
+155 *69:749 la_data_out[18] 14.4011 
+156 *69:749 *69:759 2.8576 
+157 *69:759 la_data_out[19] 14.4011 
+158 *69:759 *69:769 2.78553 
+159 *69:769 la_data_out[20] 14.4011 
+160 *69:769 *69:779 2.8576 
+161 *69:779 la_data_out[21] 14.4011 
+162 *69:779 *69:789 2.8576 
+163 *69:789 la_data_out[22] 14.4011 
+164 *69:789 *69:799 2.78553 
+165 *69:799 la_data_out[23] 14.4011 
+166 *69:799 *69:809 2.8576 
+167 *69:809 la_data_out[24] 14.4011 
+168 *69:809 *69:819 2.78553 
+169 *69:819 la_data_out[25] 14.4011 
+170 *69:819 *69:829 2.8576 
+171 *69:829 la_data_out[26] 14.4011 
+172 *69:829 *69:839 2.78553 
+173 *69:839 la_data_out[27] 14.4011 
+174 *69:839 *69:849 2.8576 
+175 *69:849 la_data_out[28] 14.4011 
+176 *69:849 *69:859 2.78553 
+177 *69:859 la_data_out[29] 14.4011 
+178 *69:859 *69:869 2.8576 
+179 *69:869 la_data_out[30] 14.4011 
+180 *69:869 *69:879 2.8576 
+181 *69:879 la_data_out[31] 14.4011 
+182 *69:879 *69:889 2.78553 
+183 *69:889 la_data_out[32] 14.4011 
+184 *69:889 *69:899 2.8576 
+185 *69:899 la_data_out[33] 14.4011 
+186 *69:899 *69:909 2.78553 
+187 *69:909 la_data_out[34] 14.4011 
+188 *69:909 *69:919 2.8576 
+189 *69:919 la_data_out[35] 14.4011 
+190 *69:919 *69:929 2.78553 
+191 *69:929 la_data_out[36] 14.4011 
+192 *69:929 *69:939 2.8576 
+193 *69:939 la_data_out[37] 14.4011 
+194 *69:939 *69:949 2.78553 
+195 *69:949 la_data_out[38] 14.4011 
+196 *69:949 *69:959 2.8576 
+197 *69:959 la_data_out[39] 14.4011 
+198 *69:959 *69:969 2.78553 
+199 *69:969 la_data_out[40] 14.4011 
+200 *69:969 *69:979 2.8576 
+201 *69:979 la_data_out[41] 14.4011 
+202 *69:979 *69:989 2.8576 
+203 *69:989 la_data_out[42] 14.4011 
+204 *69:989 *69:999 2.78553 
+205 *69:999 la_data_out[43] 14.4011 
+206 *69:999 *69:1009 2.8576 
+207 *69:1009 la_data_out[44] 14.4011 
+208 *69:1009 *69:1019 2.78553 
+209 *69:1019 la_data_out[45] 14.4011 
+210 *69:1019 *69:1029 2.8576 
+211 *69:1029 la_data_out[46] 14.4011 
+212 *69:1029 *69:1039 2.78553 
+213 *69:1039 la_data_out[47] 14.4011 
+214 *69:1039 *69:1049 2.8576 
+215 *69:1049 la_data_out[48] 14.4011 
+216 *69:1049 *69:1059 2.78553 
+217 *69:1059 la_data_out[49] 14.4011 
+218 *69:1059 *69:1069 2.8576 
+219 *69:1069 la_data_out[50] 14.4011 
+220 *69:1069 *69:1079 2.8576 
+221 *69:1079 la_data_out[51] 14.4011 
+222 *69:1079 *69:1089 2.78553 
+223 *69:1089 la_data_out[52] 14.4011 
+224 *69:1089 *69:1099 2.8576 
+225 *69:1099 la_data_out[53] 14.4011 
+226 *69:1099 *69:1109 2.78553 
+227 *69:1109 la_data_out[54] 14.4011 
+228 *69:1109 *69:1119 2.8576 
+229 *69:1119 la_data_out[55] 14.4011 
+230 *69:1119 *69:1129 2.78553 
+231 *69:1129 la_data_out[56] 14.4011 
+232 *69:1129 *69:1139 2.8576 
+233 *69:1139 la_data_out[57] 14.4011 
+234 *69:1139 *69:1149 2.78553 
+235 *69:1149 la_data_out[58] 14.4011 
+236 *69:1149 *69:1159 2.8576 
+237 *69:1159 la_data_out[59] 14.4011 
+238 *69:1159 *69:1169 2.8576 
+239 *69:1169 la_data_out[60] 14.4011 
+240 *69:1169 *69:1179 2.78553 
+241 *69:1179 la_data_out[61] 14.4011 
+242 *69:1179 *69:1189 2.8576 
+243 *69:1189 la_data_out[62] 14.4011 
+244 *69:1189 *69:1199 2.78553 
+245 *69:1199 la_data_out[63] 14.4011 
+246 *69:1199 *69:1209 2.8576 
+247 *69:1209 la_data_out[64] 14.4011 
+248 *69:1209 *69:1219 2.78553 
+249 *69:1219 la_data_out[65] 14.4011 
+250 *69:1219 *69:1229 2.8576 
+251 *69:1229 la_data_out[66] 14.4011 
+252 *69:1229 *69:1239 2.78553 
+253 *69:1239 la_data_out[67] 14.4011 
+254 *69:1239 *69:1249 2.8576 
+255 *69:1249 la_data_out[68] 14.4011 
+256 *69:1249 *69:1259 2.78553 
+257 *69:1259 la_data_out[69] 14.4011 
+258 *69:1259 *69:1269 2.8576 
+259 *69:1269 la_data_out[70] 14.4011 
+260 *69:1269 *69:1279 2.8576 
+261 *69:1279 la_data_out[71] 14.4011 
+262 *69:1279 *69:1289 2.78553 
+263 *69:1289 la_data_out[72] 14.4011 
+264 *69:1289 *69:1299 2.8576 
+265 *69:1299 la_data_out[73] 14.4011 
+266 *69:1299 *69:1309 2.78553 
+267 *69:1309 la_data_out[74] 14.4011 
+268 *69:1309 *69:1319 2.8576 
+269 *69:1319 la_data_out[75] 14.4011 
+270 *69:1319 *69:1329 2.78553 
+271 *69:1329 la_data_out[76] 14.4011 
+272 *69:1329 *69:1339 2.8576 
+273 *69:1339 la_data_out[77] 14.4011 
+274 *69:1339 *69:1349 2.78553 
+275 *69:1349 la_data_out[78] 14.4011 
+276 *69:1349 *69:1359 2.8576 
+277 *69:1359 la_data_out[79] 14.4011 
+278 *69:1359 *69:1369 2.8576 
+279 *69:1369 la_data_out[80] 14.4011 
+280 *69:1369 *69:1379 2.78553 
+281 *69:1379 la_data_out[81] 14.4011 
+282 *69:1379 *69:1389 2.8576 
+283 *69:1389 la_data_out[82] 14.4011 
+284 *69:1389 *69:1399 2.78553 
+285 *69:1399 la_data_out[83] 14.4011 
+286 *69:1399 *69:1409 2.8576 
+287 *69:1409 la_data_out[84] 14.4011 
+288 *69:1409 *69:1419 2.78553 
+289 *69:1419 la_data_out[85] 14.4011 
+290 *69:1419 *69:1429 2.8576 
+291 *69:1429 la_data_out[86] 14.4011 
+292 *69:1429 *69:1439 2.78553 
+293 *69:1439 la_data_out[87] 14.4011 
+294 *69:1439 *69:1449 2.8576 
+295 *69:1449 la_data_out[88] 14.4011 
+296 *69:1449 *69:1459 2.78553 
+297 *69:1459 la_data_out[89] 14.4011 
+298 *69:1459 *69:1469 2.8576 
+299 *69:1469 la_data_out[90] 14.4011 
+300 *69:1469 *69:1479 2.8576 
+301 *69:1479 la_data_out[91] 14.4011 
+302 *69:1479 *69:1489 2.78553 
+303 *69:1489 la_data_out[92] 14.4011 
+304 *69:1489 *69:1499 2.8576 
+305 *69:1499 la_data_out[93] 14.4011 
+306 *69:1499 *69:1509 2.78553 
+307 *69:1509 la_data_out[94] 14.4011 
+308 *69:1509 *69:1519 2.8576 
+309 *69:1519 la_data_out[95] 14.4011 
+310 *69:1519 *69:1529 2.78553 
+311 *69:1529 la_data_out[96] 14.4011 
+312 *69:1529 *69:1539 2.8576 
+313 *69:1539 la_data_out[97] 14.4011 
+314 *69:1539 *69:1549 2.78553 
+315 *69:1549 la_data_out[98] 14.4011 
+316 *69:1549 *69:1559 2.8576 
+317 *69:1559 la_data_out[99] 14.4011 
+318 *69:1559 *69:1569 2.8576 
+319 *69:1569 la_data_out[100] 14.4011 
+320 *69:1569 *69:1579 2.78553 
+321 *69:1579 la_data_out[101] 14.4011 
+322 *69:1579 *69:1589 2.8576 
+323 *69:1589 la_data_out[102] 14.4011 
+324 *69:1589 *69:1599 2.78553 
+325 *69:1599 la_data_out[103] 14.4011 
+326 *69:1599 *69:1609 2.8576 
+327 *69:1609 la_data_out[104] 14.4011 
+328 *69:1609 *69:1619 2.78553 
+329 *69:1619 la_data_out[105] 14.4011 
+330 *69:1619 *69:1629 2.8576 
+331 *69:1629 la_data_out[106] 14.4011 
+332 *69:1629 *69:1639 2.78553 
+333 *69:1639 la_data_out[107] 14.4011 
+334 *69:1639 *69:1649 2.8576 
+335 *69:1649 la_data_out[108] 14.4011 
+336 *69:1649 *69:1659 2.78553 
+337 *69:1659 la_data_out[109] 14.4011 
+338 *69:1659 *69:1669 2.8576 
+339 *69:1669 la_data_out[110] 14.4011 
+340 *69:1669 *69:1679 2.8576 
+341 *69:1679 la_data_out[111] 14.4011 
+342 *69:1679 *69:1689 2.78553 
+343 *69:1689 la_data_out[112] 14.4011 
+344 *69:1689 *69:1699 2.8576 
+345 *69:1699 la_data_out[113] 14.4011 
+346 *69:1699 *69:1709 2.78553 
+347 *69:1709 la_data_out[114] 14.4011 
+348 *69:1709 *69:1719 2.8576 
+349 *69:1719 la_data_out[115] 14.4011 
+350 *69:1719 *69:1729 2.78553 
+351 *69:1729 la_data_out[116] 14.4011 
+352 *69:1729 *69:1739 2.8576 
+353 *69:1739 la_data_out[117] 14.4011 
+354 *69:1739 *69:1749 2.78553 
+355 *69:1749 la_data_out[118] 14.4011 
+356 *69:1749 *69:1759 2.8576 
+357 *69:1759 la_data_out[119] 14.4011 
+358 *69:1759 *69:1769 2.8576 
+359 *69:1769 la_data_out[120] 14.4011 
+360 *69:1769 *69:1779 2.78553 
+361 *69:1779 la_data_out[121] 14.4011 
+362 *69:1779 *69:1789 2.8576 
+363 *69:1789 la_data_out[122] 14.4011 
+364 *69:1789 *69:1799 2.78553 
+365 *69:1799 la_data_out[123] 14.4011 
+366 *69:1799 *69:1809 2.8576 
+367 *69:1809 la_data_out[124] 14.4011 
+368 *69:1809 *69:1819 2.78553 
+369 *69:1819 la_data_out[125] 14.4011 
+370 *69:1819 *69:1829 2.8576 
+371 *69:1829 la_data_out[126] 14.4011 
+372 *69:1829 *69:1839 2.78553 
+373 *69:1839 la_data_out[127] 14.4011 
+374 *69:1839 *69:1851 6.19553 
+375 *69:1851 *69:1853 76.0179 
+376 *69:1853 io_out[0] 5.4874 
+377 *69:1853 *69:1863 178.018 
+378 *69:1863 io_out[1] 5.4874 
+379 *69:1863 *69:1873 178.018 
+380 *69:1873 *69:1875 3.41 
+381 *69:1875 *69:1879 3.60113 
+382 *69:1879 *69:1881 178.018 
+383 *69:1881 io_out[3] 5.63153 
+384 *69:1881 *69:1893 13.1964 
+385 *69:1893 *69:1895 165.482 
+386 *69:1895 io_out[4] 5.55947 
+387 *69:1895 *69:1905 178.018 
+388 *69:1905 io_out[5] 5.55947 
+389 *69:1905 *69:1917 2.41071 
+390 *69:1917 *69:1919 176.268 
+391 *69:1919 *69:1923 3.60113 
+392 *69:1923 *69:1925 3.41 
+393 *69:1925 *69:1927 237.518 
+394 *69:1927 *69:1929 3.41 
+395 *69:1929 *69:1933 3.60113 
+396 *69:1933 *69:1935 190.339 
+397 *69:1935 *69:1939 47.2321 
+398 *69:1939 io_out[8] 5.55947 
+399 *69:1939 *69:1949 237.518 
+400 *69:1949 io_out[9] 5.55947 
+401 *69:1949 *69:1961 18.5714 
+402 *69:1961 *69:1963 219.607 
+403 *69:1963 *69:1967 3.60113 
+404 *69:1967 *69:1969 3.41 
+405 *69:1969 *69:1971 236.911 
+406 *69:1971 io_out[11] 5.4874 
+407 *69:1971 *69:1981 237.518 
+408 *69:1981 io_out[12] 5.4874 
+409 *69:1981 *69:1991 237.518 
+410 *69:1991 io_out[13] 5.4874 
+411 *69:1991 *69:2003 18.3571 
+412 *69:2003 *69:2005 215.75 
+413 *69:2005 *69:2009 6.17857 
+414 *69:2009 io_out[14] 5.99187 
+415 *69:2009 *69:2019 74.1964 
+416 *69:2019 io_out[15] 49.7205 
+417 *69:1967 io_out[10] 2.0774 
+418 *69:1929 io_out[7] 2.0774 
+419 *69:1923 io_out[6] 2.0774 
+420 *69:1875 io_out[2] 2.0774 
+421 *69:1851 *69:2059 10.375 
+422 *69:2059 user_irq[0] 1.27679 
+423 *69:2059 *69:2075 6.96429 
+424 *69:2075 user_irq[2] 17.5446 
+425 *69:2075 user_irq[1] 0.883929 
+*END
+
+*D_NET *70 0.341468
+*CONN
+*P io_oeb[27] O
+*P io_oeb[28] O
+*P io_oeb[29] O
+*P io_oeb[30] O
+*P io_oeb[31] O
+*I *420:OEB_FLAGS O *D alu
+*CAP
+1 io_oeb[27] 0.000765607
+2 io_oeb[28] 0.000800882
+3 io_oeb[29] 0.000787046
+4 io_oeb[30] 0.000733172
+5 io_oeb[31] 0.000904243
+6 *420:OEB_FLAGS 0.000364383
+7 *70:73 0.0078792
+8 *70:63 0.0142571
+9 *70:61 0.00718043
+10 *70:49 0.00906911
+11 *70:47 0.00752124
+12 *70:37 0.000810107
+13 *70:35 0.00704161
+14 *70:33 0.00704161
+15 *70:17 0.00114237
+16 *70:13 0.0371353
+17 *70:11 0.0368972
+18 *70:9 0.00707448
+19 *70:7 0.00743887
+20 *70:9 *81:11 0.0266835
+21 *70:13 *81:13 0.0522408
+22 *70:49 *81:13 0
+23 *70:61 *81:13 0
+24 *70:63 *81:13 0
+25 *68:9 *70:9 0.0332556
+26 *68:13 *70:13 3.04937e-05
+27 *68:27 *70:13 0.00140982
+28 *68:89 *70:9 0.00334484
+29 *69:127 *70:35 0.00455834
+30 *69:137 *70:35 0.0142742
+31 *69:137 *70:49 0.00476612
+32 *69:149 *70:49 0.00215732
+33 *69:151 *70:49 0.00678782
+34 *69:151 *70:61 0.00111641
+35 *69:151 *70:63 0.0169805
+36 *69:151 *70:73 0.0190182
+*RES
+1 *420:OEB_FLAGS *70:7 10.7582 
+2 *70:7 *70:9 57.1959 
+3 *70:9 *70:11 3.41 
+4 *70:11 *70:13 1139.73 
+5 *70:13 *70:17 4.1056 
+6 *70:17 io_oeb[31] 3.196 
+7 *70:17 *70:33 3.41 
+8 *70:33 *70:35 230.839 
+9 *70:35 *70:37 3.41 
+10 *70:37 io_oeb[30] 2.00533 
+11 *70:37 *70:47 3.60113 
+12 *70:47 *70:49 232.661 
+13 *70:49 io_oeb[29] 5.55947 
+14 *70:49 *70:61 25.2143 
+15 *70:61 *70:63 208.107 
+16 *70:63 io_oeb[28] 5.4874 
+17 *70:63 *70:73 233.268 
+18 *70:73 io_oeb[27] 5.4874 
+*END
+
+*D_NET *71 0.500715
+*CONN
+*P io_out[19] O
+*I *420:Y[0] O *D alu
+*CAP
+1 io_out[19] 0.000682051
+2 *420:Y[0] 0.000993187
+3 *71:13 0.0167304
+4 *71:11 0.0160483
+5 *71:9 0.142604
+6 *71:7 0.143597
+7 *71:13 *72:13 0.0667745
+8 *39:9 *71:13 0.100726
+9 *69:199 *71:13 0.000486393
+10 *69:219 *71:13 0.00906421
+11 *69:229 *71:13 0.00300831
+*RES
+1 *420:Y[0] *71:7 6.20807 
+2 *71:7 *71:9 2936.88 
+3 *71:9 *71:11 3.41 
+4 *71:11 *71:13 157.008 
+5 *71:13 io_out[19] 16.8296 
+*END
+
+*D_NET *72 0.427781
+*CONN
+*P io_out[20] O
+*I *420:Y[1] O *D alu
+*CAP
+1 io_out[20] 0.000652344
+2 *420:Y[1] 0.00172559
+3 *72:13 0.0110214
+4 *72:11 0.010369
+5 *72:9 0.141577
+6 *72:7 0.143303
+7 *72:13 *73:13 0.0334571
+8 *69:199 *72:13 0.00039888
+9 *69:209 *72:13 0.0138611
+10 *69:219 *72:13 0.00464111
+11 *71:13 *72:13 0.0667745
+*RES
+1 *420:Y[1] *72:7 8.37007 
+2 *72:7 *72:9 2915.62 
+3 *72:9 *72:11 3.41 
+4 *72:11 *72:13 104.039 
+5 *72:13 io_out[20] 16.2225 
+*END
+
+*D_NET *73 0.425043
+*CONN
+*P io_out[21] O
+*I *420:Y[2] O *D alu
+*CAP
+1 io_out[21] 0.000622235
+2 *420:Y[2] 0.00205848
+3 *73:13 0.00549293
+4 *73:11 0.0048707
+5 *73:9 0.0953823
+6 *73:7 0.0974407
+7 *73:9 *74:9 0.131442
+8 *36:9 *73:13 0.00733537
+9 *36:15 *73:9 0.000198689
+10 *37:9 *73:13 0.0132881
+11 *37:19 *73:9 0
+12 *69:199 *73:13 0.0252503
+13 *69:209 *73:13 0.00820388
+14 *72:13 *73:13 0.0334571
+*RES
+1 *420:Y[2] *73:7 9.45107 
+2 *73:7 *73:9 2894.38 
+3 *73:9 *73:11 3.41 
+4 *73:11 *73:13 52.1512 
+5 *73:13 io_out[21] 15.6154 
+*END
+
+*D_NET *74 0.327042
+*CONN
+*P io_out[22] O
+*I *420:Y[3] O *D alu
+*CAP
+1 io_out[22] 0.00128029
+2 *420:Y[3] 0.00223977
+3 *74:9 0.0953816
+4 *74:7 0.0963411
+5 *37:19 io_out[22] 0.000262217
+6 *38:9 io_out[22] 9.51322e-05
+7 *73:9 *74:9 0.131442
+*RES
+1 *420:Y[3] *74:7 9.5952 
+2 *74:7 *74:9 2867.66 
+3 *74:9 io_out[22] 25.0105 
+*END
+
+*D_NET *75 0.327086
+*CONN
+*P io_out[23] O
+*I *420:Y[4] O *D alu
+*CAP
+1 io_out[23] 0.00425898
+2 *420:Y[4] 0.000409691
+3 *75:21 0.143428
+4 *75:19 0.147222
+5 *75:9 0.0117833
+6 *75:7 0.00414079
+7 *75:19 *78:21 0.0135995
+8 *36:19 io_out[23] 0.000481862
+9 *69:189 io_out[23] 0.00176213
+*RES
+1 *420:Y[4] *75:7 4.6226 
+2 *75:7 *75:9 74.1964 
+3 *75:9 *75:19 38.1251 
+4 *75:19 *75:21 2772.34 
+5 *75:21 io_out[23] 35.4098 
+*END
+
+*D_NET *76 0.451119
+*CONN
+*P io_out[24] O
+*I *420:Y[5] O *D alu
+*CAP
+1 io_out[24] 0.0180855
+2 *420:Y[5] 0
+3 *76:8 0.0180855
+4 *76:6 0.10181
+5 *76:4 0.10181
+6 *76:6 *77:6 0.205361
+7 *76:6 *78:21 0.000322558
+8 *35:5 io_out[24] 0.0056451
+*RES
+1 *420:Y[5] *76:4 3.41 
+2 *76:4 *76:6 473.162 
+3 *76:6 *76:8 3.41 
+4 *76:8 io_out[24] 62.0008 
+*END
+
+*D_NET *77 0.424932
+*CONN
+*P io_out[25] O
+*I *420:Y[6] O *D alu
+*CAP
+1 io_out[25] 0.021934
+2 *420:Y[6] 0
+3 *77:8 0.021934
+4 *77:6 0.0878517
+5 *77:4 0.0878517
+6 *76:6 *77:6 0.205361
+*RES
+1 *420:Y[6] *77:4 3.41 
+2 *77:4 *77:6 428.524 
+3 *77:6 *77:8 3.41 
+4 *77:8 io_out[25] 62.145 
+*END
+
+*D_NET *78 0.338002
+*CONN
+*P io_out[26] O
+*I *420:Y[7] O *D alu
+*CAP
+1 io_out[26] 0.0109977
+2 *420:Y[7] 0.00786175
+3 *78:23 0.154178
+4 *78:21 0.151043
+5 *75:19 *78:21 0.0135995
+6 *76:6 *78:21 0.000322558
+*RES
+1 *420:Y[7] *78:21 46.9616 
+2 *78:21 *78:23 381.862 
+3 *78:23 io_out[26] 36.44 
+*END
+
+*D_NET *79 0.241846
+*CONN
+*P io_out[27] O
+*I *420:IO_BUS[0] O *D alu
+*CAP
+1 io_out[27] 0.00129124
+2 *420:IO_BUS[0] 0.00689828
+3 *79:13 0.104604
+4 *79:11 0.110211
+5 *79:11 *80:11 0.0180816
+6 *79:11 *81:11 0.000760458
+*RES
+1 *420:IO_BUS[0] *79:11 46.3046 
+2 *79:11 *79:13 2128.77 
+3 *79:13 io_out[27] 7.0008 
+*END
+
+*D_NET *80 0.23562
+*CONN
+*P io_out[28] O
+*I *420:IO_BUS[1] O *D alu
+*CAP
+1 io_out[28] 0.00200899
+2 *420:IO_BUS[1] 0.00411071
+3 *80:13 0.0939666
+4 *80:11 0.0960683
+5 *80:11 *81:11 0.0213837
+6 *79:11 *80:11 0.0180816
+*RES
+1 *420:IO_BUS[1] *80:11 48.7243 
+2 *80:11 *80:13 1895.02 
+3 *80:13 io_out[28] 9.1628 
+*END
+
+*D_NET *81 0.238753
+*CONN
+*P io_out[29] O
+*I *420:IO_BUS[2] O *D alu
+*CAP
+1 io_out[29] 0.000951693
+2 *420:IO_BUS[2] 0.000418316
+3 *81:13 0.0637442
+4 *81:11 0.0674725
+5 *81:7 0.00509829
+6 *68:13 *81:13 0
+7 *68:65 *81:13 0
+8 *68:77 *81:13 0
+9 *68:79 *81:13 0
+10 *69:69 *81:13 0
+11 *69:79 *81:13 0
+12 *69:89 *81:13 0
+13 *69:113 *81:13 0
+14 *69:125 *81:13 0
+15 *69:127 *81:13 0
+16 *69:137 *81:13 0
+17 *70:9 *81:11 0.0266835
+18 *70:13 *81:13 0.0522408
+19 *70:49 *81:13 0
+20 *70:61 *81:13 0
+21 *70:63 *81:13 0
+22 *79:11 *81:11 0.000760458
+23 *80:11 *81:11 0.0213837
+*RES
+1 *420:IO_BUS[2] *81:7 11.3654 
+2 *81:7 *81:11 45.1836 
+3 *81:11 *81:13 1661.88 
+4 *81:13 io_out[29] 5.9198 
+*END

@@ -210,7 +210,8 @@ module alu (
     input wire [1:0] S,
 
     output wire [7:0] Y,
-    output wire [4:0] IO_BUS
+    output wire [4:0] IO_BUS,
+    output wire OEB_FLAGS
 );
 
     // --- Cables internos de resultados aritméticos ---
@@ -291,5 +292,6 @@ end
 assign IO_BUS[2:0] = flags_out;
 assign IO_BUS[3] = 1'b0;
 assign IO_BUS[4] = 1'b1;
+assign OEB_FLAGS = M;
 
 endmodule
